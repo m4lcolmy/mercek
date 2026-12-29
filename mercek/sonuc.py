@@ -195,6 +195,8 @@ class Sonuc(Adw.Window):
 
     def kart_koy(self, kart):
         """Kelime ya da ibare kartı, çevirinin yerine geçer."""
+        if not self.veri and not kart.tek and self.kucuk != "cevap":
+            self.acik = True  # ibarede kelimelerin anlamı hemen görünsün; kullanıcı kapattıysa yeniden açılmaz
         self.veri, self.turkce = kart, kart.ozet
         self._ciz()
 

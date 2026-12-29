@@ -54,3 +54,4 @@ kısayolu ekle. Her özelliği çalıştırarak dene, elle denemem gerekenleri s
 - Çeviri penceresi başka yere tıklayınca kapansın.
 - Çeviri penceresi çok daha küçük olsun, "Mercek" başlığı olmasın. Seçilen: **küçük kart** (anlam ve Arapçası, gerisi oka tıklayınca) varsayılan;
   **yalnız cevap** ayarlardan seçilebilir.
+- İbarede (2-5 kelime) kart **açık** gelsin: kelimelerin anlamı tıklamadan görünsün.

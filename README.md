@@ -29,7 +29,7 @@ cd mercek
 Ne kadar seçtiğine göre farklı sonuç gelir:
 
 - **Tek kelime:** sözlük kartı. Cümleye uyan anlam üstte; oka tıklayınca kökü, ekleri, çoğulu ya da çekimi ve Türkçedeki akrabaları açılır.
-- **2-5 kelime:** kalıpsa kalıbın anlamı, değilse çevirisi ve kelimelerin tek tek anlamı.
+- **2-5 kelime:** kalıpsa kalıbın anlamı, değilse çevirisi; altında kelimelerin tek tek anlamı.
 - **Daha uzunu:** çeviri. Nahiv, fıkıh ve hadis terimleri yerleşik Türkçesiyle verilir.
 
 Uzun çeviride ok, okunan Arapça metni gösterir; içindeki bir kelimeye tıklarsan kartı açılır.
