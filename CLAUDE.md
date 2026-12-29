@@ -40,7 +40,7 @@ gapplication action io.github.m4lcolmy.Mercek sec           # kısayolun yaptı�
 - Ölçüm: `karsilastir_model.py` (kullanıcının sayfaları), `bagimsiz.py` (yayımlanmış başka görüntüler).
   Her OCR değişikliğinde ikisi de koşulur.
 - Denendi, alınmadı: sözlükle nokta düzeltmesi (ب/ت/ن, ف/ق…) — doğru kelimeleri bozuyor.
-- `dil/harf.npz` 224 MB; yayından önce budanacak.
+- `dil/harf.npz` 224 MB, budanmadan yayımlandı; budanırsa üç sahne yeniden ölçülür.
 - `tokenizers` 1.x arayüzü değişti (`encode` yok); **`tokenizers<1`** kullan.
 - Uygulama: `uygulama.py` (GTK4/libadwaita, D-Bus hizmeti), `secim.py`, `sonuc.py`, `ana.py` (ayarlar, geçmiş),
   `isci.py` (tek iş parçacığı: OCR + çeviri), `ceviri.py` (llama-server / NLLB), `kisayol.py`, `ekran.py` (yalnız X11).
@@ -49,4 +49,5 @@ gapplication action io.github.m4lcolmy.Mercek sec           # kısayolun yaptı�
 - GTK4/X11: tam ekran pencereye `set_default_size` verilmezse tam ekran olmuyor; pencere türü UTILITY yapılırsa da.
 - Arayüz denemesi: Xephyr içinde ayrı D-Bus ile `gnome-shell --x11`; kullanıcının ekranını meşgul etme.
 - Kelimeye satır bağlamı vermek çeviriyi tutarlı iyileştirmedi (10 kelimede 3 iyi, 2 kötü); alınmadı.
-- `kur.sh` modelleri `m4lcolmy/mercek` deposunun `modeller-1` sürümünden indirir; **bu sürüm henüz yok**, yayında oluşturulacak.
+- Yayın (2026-12-29): github.com/m4lcolmy/mercek, Apache-2.0. `kur.sh` okuma modellerini `modeller-1` sürümünden indirir;
+  model değişince yeni sürüm (`modeller-2`…) aç, eskisinin üstüne yazma. README görüntüsünde kitap sayfası değil, kendi ürettiğimiz sayfa var.
