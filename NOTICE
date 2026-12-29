@@ -1,0 +1,10 @@
+Mercek
+Copyright 2026 m4lcolmy
+
+Bu ürün Waraqa'dan parçalar içerir (Copyright 2026 iEasyBooks / Waraqa Contributors,
+https://github.com/ieasybooks/waraqa, Apache License 2.0). Waraqa da Ketab OCR'dan
+türetilmiştir (https://github.com/iw4p/ketab-ocr, Apache License 2.0).
+
+- scripts/waraqa_reader.py: Waraqa'nın train/reader.py dosyası, başına kaynak satırı eklendi.
+- mercek.onnx (sürüm dosyası): Waraqa v1 okuyucusunun sentetik satırlarla ek eğitilmiş hâli.
+- lines.onnx (Waraqa'dan indirilir): PaddleOCR PP-OCRv5 satır bulucusu, Apache License 2.0.

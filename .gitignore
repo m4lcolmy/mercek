@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+# İndirilen modeller ve çalıştırılabilirler
+models/
+vendor/
+# Deneme görüntüleri kitap sayfalarıdır, depoya girmez
+deneme/goruntuler/
+deneme/sonuc/
+deneme/*.json
+.venv-egitim/
+deneme/bagimsiz/
+deneme/set/
+deneme/*.txt

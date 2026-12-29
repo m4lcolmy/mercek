@@ -1,0 +1,4 @@
+.mercek-secim { background: black; }
+.mercek-ipucu { background: rgba(20,20,24,.88); color: white; padding: 9px 18px; border-radius: 99px; font-weight: 600; }
+.mercek-arapca { font-family: "Amiri", "Noto Naskh Arabic", "Scheherazade New", serif; }
+.mercek-kaynak { background: alpha(currentColor, .05); border-radius: 12px; padding: 10px 14px; }
