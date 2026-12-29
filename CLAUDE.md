@@ -51,3 +51,26 @@ gapplication action io.github.m4lcolmy.Mercek sec           # kısayolun yaptı�
 - Kelimeye satır bağlamı vermek çeviriyi tutarlı iyileştirmedi (10 kelimede 3 iyi, 2 kötü); alınmadı.
 - Yayın (2026-12-29): github.com/m4lcolmy/mercek, Apache-2.0. `kur.sh` okuma modellerini `modeller-1` sürümünden indirir;
   model değişince yeni sürüm (`modeller-2`…) aç, eskisinin üstüne yazma. README görüntüsünde kitap sayfası değil, kendi ürettiğimiz sayfa var.
+
+## Kelime kartı ve terim bekçisi (2026-12-29'da başladı)
+- Karar: anlam **sözlükten**, model yalnız Türkçeleştirir ve cümleyi çevirir. Kaynaklar: Wiktionary (kaikki dökümü), CAMeL calima-msa-r13
+  (kök, ek, hareke; GPL v2 → `kok.db` ayrı dosya), Türkçe Vikisözlük, elle yazılanlar. Klasik Arapça sözlükler (islamlab) **alınmadı**: tanımları Arapça.
+- Kullanıcı istemedi: okuma şüphesi göstergesi, "kaçıncı kez soruyorsun". Kartta boş satır, dilbilgisi süsü olmasın.
+- Veri hattı (sırayla): `wikt_oz.py` → `kok_kur.py` → `sozluk_siklik.py` → `sozluk_ham.py` → `sozluk_cevir.py [en az sıklık]` (llama-server 8391'de,
+  `vendor/vulkan`, `--device Vulkan1 -ngl 99 -np 8`; kaldığı yerden sürer) → `sozluk_kur.py` → `models/sozluk/sozluk.db`.
+- Elle düzeltme yerleri: `veri/sozluk_elle.txt` (maddeler), `ibare_elle.txt` (kalıplar), `oncelik.txt` (aynı yazılışta hangisi önce), `terim.txt`
+  (uzun cümlede modele verilen karşılıklar). Değişince `sozluk_kur.py` koşulur.
+- `mercek/kok.py` çözümleyici (PyTorch'suz), `mercek/sozluk.py` kart (`Kart`, `Madde`, `Sozluk.kart/terimler/ibare`), `isci.py`: `_kisa` (1–5 kelime),
+  `tikla` → `bildir(no,"tik",(kelime,Kart))`, `kart` → "kart", "kart_bitti". Doğru anlam: satır çevrilir, çeviride karşılığı geçen anlam öne alınır (25 örnekte 12 → 20).
+- Sözlük SQLite'ı yalnız işçi iş parçacığından okunur (aynı anda okuma bozuk satır veriyor).
+- Ölçüm (2026-12-29, görülmemiş örnekler): sayfalarından 65 kelimenin 62'sinde, başka klasik metinlerden 60 kelimenin 54'ünde kart çıktı.
+  Doğru anlamı seçme 25 örnekte 21. Okuma üç sahnede eskisiyle birebir aynı.
+- Denendi, alınmadı: ibareyi satırıyla birlikte çevirtmek (model fazlasını çeviriyor), ibarede kelime anlamlarını modele ipucu vermek (kopyalıyor).
+- Seçilebilir Gtk.Label'da GestureClick "released" gelmez; `sonuc.py` bırakmayı EventControllerLegacy'den alır, olayı `get_current_event()` ile okur.
+- Pencere testi: iç oturumda seçim ekranı **boyanmadan** fareye basma (tıklama arkadaki pencereyi öne alır, seçim takılır).
+- Yayın: `sozluk.db` ve `kok.db` **`modeller-2`** sürümünde; `kur.sh` oradan indirir. Sözlük değişince önce yeni sürüm yüklenir, sonra kod gönderilir.
+  `kur.sh` kurulu olan dosyayı yeniden indirmez: yeni sözlük için dosya adı ya da denetimi de değişmeli.
+- Kart tasarımı (kullanıcı 2026-12-29'da düzelttirdi): Türkçe asla heceden bölünmez, yer boşa harcanmaz, Arapça **Noto Naskh Arabic** (Amiri değil; Claude'daki
+  okuma yazı tipi de bu). Kartların hepsini bir arada görmek için `kart_yap` çıktısını tek pencereye dizip koyu ve açık temada bak.
+- Özel adlar: `veri/ad_elle.txt` (elle), gerisini `scripts/ozel_ad.py` harekesinden Türkçe yazar. Ders: Wiktionary'nin "a male given name" anlamı içi boş diye
+  **atılmaz**, ad olarak gösterilir (yoksa طه "İslam peygamberi" çıkıyordu). Cümle çevirisinde ad geçiyorsa (Taha, Hasan) ad anlamı öne gelir.

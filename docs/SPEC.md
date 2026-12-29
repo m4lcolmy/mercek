@@ -29,7 +29,7 @@ Model sonradan ayarlardan değiştirilebilsin.
 - Pencere: Türkçe çeviri, altında açılabilir Arapça metin, kopyala düğmesi, Esc ile kapanma.
 
 ## Şimdilik yok
-Kelime/kök analizi, işaretli metin çevirisi, Anki.
+İşaretli metin çevirisi, Anki.
 
 ## Teslim
 sudo veya büyük indirme öncesi sor. Kurulum/kaldırma betiği, .desktop dosyası ve
@@ -40,3 +40,11 @@ kısayolu ekle. Her özelliği çalıştırarak dene, elle denemem gerekenleri s
 - **Hy-MT3 1.8B (Q4)** karşılaştırmaya ve ayarlardaki model seçeneklerine eklensin.
 - **GitHub'da açık kaynak yayın.** README'nin en başında alan seçimini ve çeviriyi gösteren
   uygulama içi görüntü olsun; metin okunaklı ve kısa cümleli olsun.
+
+## Kelime ve ibare (2026-12-29, plan onaylandı)
+- Kelime, ibare ve uzun cümle **ayrı yollarla** çevrilsin. Kelimede muhtemel anlamlar ve kök.
+- En iyi sözlük hangisiyse o kullanılsın; uygulama ticari yayımlanmayacak.
+- Kartta **yalnız kelimeye bakan birinin gerçekten aradığı** şeyler olsun, boş şey gösterilmesin.
+- Girecekler: terim bekçisi (sözlük uzun cümleyi de düzeltir), kökün Türkçedeki akrabaları,
+  Arapça metinde kelimeye tıklayınca kart, klasik/bugünkü anlam ayrımı.
+- **İstenmedi, ekleme:** okuma şüphesini gösterme, "bu kelimeyi kaçıncı kez soruyorsun".

@@ -90,7 +90,7 @@ class Uygulama(Adw.Application):
 
         if self.sonuc:
             self.sonuc.destroy()  # yazı boyu değişmiş olabilir; yenisi ucuz
-        self.sonuc = Sonuc(self, self.ayar, self._sonuc_kapandi)
+        self.sonuc = Sonuc(self, self.ayar, self._sonuc_kapandi, lambda *a: self.isci.tikla(self.no, *a))
         return self.sonuc
 
     def _sonuc_kapandi(self):
@@ -105,6 +105,13 @@ class Uygulama(Adw.Application):
         elif tur == "parca":
             self.parcalar[veri[0]] = veri[1]
             self.sonuc.turkce_koy("\n".join(self.parcalar.values()))
+        elif tur == "kart":
+            self.sonuc.kart_koy(veri)
+        elif tur == "tik":
+            self.sonuc.balon_ac(*veri)
+        elif tur == "kart_bitti":
+            if self.ana:
+                self.ana.yenile()
         elif tur == "bitti":
             self.sonuc.turkce_koy(veri, bitti=True)
             if self.ana:
@@ -119,6 +126,8 @@ class Uygulama(Adw.Application):
         p = self._pencere()
         p.arapca_koy(k["arapca"])
         p.turkce_koy(k["turkce"], bitti=True)
+        if k.get("model") == "sözlük":  # kelime kartı kısa hâliyle saklanır, yeniden kurulur
+            self.no = self.isci.kart(k["arapca"])
         p.goster()
 
 

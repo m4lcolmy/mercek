@@ -1,0 +1,110 @@
+# Terim bekçisi: uzun cümle çevrilirken modele önceden verilen karşılıklar. harekeli madde|Türkçesi
+عِدَّة|iddet
+قُرْء|kur' (âdet dönemi)
+قَرْء|kur' (âdet dönemi)
+قُرُوء|kur' (âdet dönemi)
+مُبْتَدَأ|mübteda
+خَبَر|haber
+مَرْفُوع|merfu
+مَنْصُوب|mansup
+مَجْرُور|mecrur
+مَجْزُوم|meczum
+مَفْعُول|mef'ul
+فاعِل|fail
+نَكِرَة|nekre
+مَعْرِفَة|marife
+مُضارِع|muzari
+إِعْراب|irab
+مَبْنِيّ|mebni
+تَمْيِيز|temyiz
+تَنْوِين|tenvin
+مُضاف|muzaf
+زَكاة|zekât
+رَكْعَة|rekât
+رُكُوع|rükû
+سُجُود|secde
+سَجْدَة|secde
+وُضُوء|abdest
+غُسْل|gusül
+تَيَمُّم|teyemmüm
+طَهارَة|taharet
+نَجاسَة|necaset
+حَيْض|hayız
+نِفاس|nifas
+جَنابَة|cünüplük
+حَدَث|abdestsizlik
+اِعْتِكاف|itikâf
+إِحْرام|ihram
+طَواف|tavaf
+عُمْرَة|umre
+كَفّارَة|kefaret
+نِصاب|nisap
+دِيَة|diyet
+قِصاص|kısas
+خُلْع|hul'
+ظِهار|zıhar
+لِعان|lian
+إِيلاء|îlâ
+مَهْر|mehir
+صَداق|mehir
+رِبا|faiz
+رَهْن|rehin
+شُفْعَة|şuf'a
+وَقْف|vakıf
+وَصِيَّة|vasiyet
+هِبَة|hibe
+إِجارَة|icare (kiralama)
+مُضارَبَة|mudarebe
+قَذْف|kazf (zina iftirası)
+تَعْزِير|tazir
+قِياس|kıyas
+إِجْماع|icma
+اِجْتِهاد|içtihat
+اِسْتِحْسان|istihsan
+اِسْتِصْحاب|istishab
+اِسْتِحْباب|müstehap oluş
+مُسْتَحَبّ|müstehap
+مَنْدُوب|mendup
+مَكْرُوه|mekruh
+مُباح|mubah
+واجِب|vacip
+فَرْض|farz
+سُنَّة|sünnet
+مَذْهَب|mezhep
+إِسْناد|isnad
+سَنَد|sened
+مَتْن|metin
+مُرْسَل|mürsel
+مُسْنَد|müsned
+مُنْقَطِع|münkatı
+مَوْقُوف|mevkuf
+مُتَواتِر|mütevatir
+راوِي|ravi
+ثِقَة|sika (güvenilir)
+ناسِخ|nâsih
+مَنْسُوخ|mensuh
+نَسْخ|nesih
+إِعادَة|iade
+اِقْتِداء|uyma
+تَرْتِيب|sıra gözetme (tertip)
+حَجّ|hac
+إِمام|imam
+صَحابِيّ|sahabi
+تابِعِيّ|tâbiîn
+قِبْلَة|kıble
+مضاف إليه|muzafun ileyh
+مفعول به|mef'ulün bih
+مفعول مطلق|mef'ulü mutlak
+جار ومجرور|car-mecrur
+نائب الفاعل|naib-i fail
+اسم الفاعل|ism-i fail
+اسم المفعول|ism-i mef'ul
+في الجملة|genel olarak
+من باب أولى|evleviyetle
+فيه نظر|tartışmaya açıktır
+لا بأس به|sakıncası yok
+شفعة|şuf'a
+لعان|lian
+التابعي|tâbiîn'den olan kişi
+قروء|kur' (âdet dönemi)
+سد الذرائع|sedd-i zerâi

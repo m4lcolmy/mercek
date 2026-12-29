@@ -6,6 +6,7 @@ veri=${XDG_DATA_HOME:-$HOME/.local/share}
 hedef=$veri/mercek
 kimlik=io.github.m4lcolmy.Mercek
 surum=https://github.com/m4lcolmy/mercek/releases/download/modeller-1
+sozluk=https://github.com/m4lcolmy/mercek/releases/download/modeller-2
 
 [ "$(uname -m)" = x86_64 ] || { echo "Mercek şimdilik yalnız 64 bit Intel/AMD bilgisayarda çalışıyor."; exit 1; }
 if ! /usr/bin/python3 -c 'import gi, venv, ensurepip
@@ -23,6 +24,8 @@ declare -A adres=(
   [waraqa/lines.onnx]=https://huggingface.co/ieasybooks-org/waraqa/resolve/main/book/lines.onnx
   [dil/harf.npz]=$surum/harf.npz
   [dil/sonek.txt]=$surum/sonek.txt
+  [sozluk/sozluk.db]=$sozluk/sozluk.db
+  [sozluk/kok.db]=$sozluk/kok.db
   [ceviri/Hy-MT3-1.8B-Q4_K_M.gguf]=https://huggingface.co/tencent/Hy-MT3-1.8B-GGUF/resolve/main/Hy-MT3-1.8B-Q4_K_M.gguf
 )
 llama=https://github.com/ggml-org/llama.cpp/releases/download/b13792/llama-b13792-bin-ubuntu-x64.tar.gz
@@ -38,7 +41,7 @@ fi
 
 # --- dosyalar ---
 gdbus call --session --dest $kimlik --object-path /io/github/m4lcolmy/Mercek --method org.gtk.Actions.Activate kapat '[]' '{}' >/dev/null 2>&1 || true
-mkdir -p "$hedef"/models/{waraqa,dil,ceviri} "$hedef/vendor"
+mkdir -p "$hedef"/models/{waraqa,dil,ceviri,sozluk} "$hedef/vendor"
 for d in mercek veri; do
   rm -rf "${hedef:?}/$d"
   cp -r "$kaynak/$d" "$hedef/$d"

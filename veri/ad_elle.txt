@@ -1,0 +1,232 @@
+# Özel adlar: harekeli yazılış|Türkçesi ; açıklama. "-" o maddeyi kartlardan çıkarır.
+طٰهٰ|Tâhâ {kişi adı} ; Tâhâ suresi (20. sure)
+مُحَمَّد|Muhammed ; Hz. Muhammed (s.a.v.) ; Muhammed suresi (47. sure)
+إِبْرَاهِيم|İbrahim ; Hz. İbrahim ; İbrahim suresi (14. sure)
+إِسْلَام|İslam
+حَمْزَة|Hamza
+عَبَّاس|Abbas
+سَعْد|Sa'd
+جَعْفَر|Cafer
+مُوسَى|Musa ; Hz. Musa
+إِسْحَاق|İshak ; Hz. İshak
+سُفْيَان|Süfyan
+عُثْمَان|Osman
+هِشَام|Hişam
+دَاوُد|Davud ; Hz. Davud
+خَالِد|Halid
+حُسَيْن|Hüseyin
+حَسَن|Hasan
+عُمَر|Ömer
+أَحْمَد|Ahmed
+عَلِيّ|Ali
+إِسْمَاعِيل|İsmail ; Hz. İsmail
+يُوسِف|Yusuf ; Hz. Yusuf ; Yusuf suresi (12. sure)
+مَكَّة|Mekke
+رَبِيعَة|Rebîa
+حَافِظ|Hâfız {kişi adı} ; hadis hafızı {hadis}
+عُمْران|Umran
+عِمْرَان|İmran
+يَعْقُوب|Yakub ; Hz. Yakub
+عِيسَى|İsa ; Hz. İsa
+يُونِس|Yunus ; Hz. Yunus ; Yunus suresi (10. sure)
+زُبَيْر|Zübeyr
+جابِر|Câbir
+آدَم|Âdem ; Hz. Âdem
+رَبِيع|Rebî {kişi adı} ; bahar
+أَيُّوب|Eyüp ; Hz. Eyüp
+رَمَضَان|ramazan ; Ramazan {kişi adı}
+شَرِيعَة|-
+سُورَة|-
+آيَة|-
+تِيم|-
+مَعْلاة|-
+اَلْبُو|-
+هُو|-
+شِين|-
+حاء|-
+صاد|-
+طاء|-
+ضاد|-
+ظاء|-
+تِرْمِذِيّ|Tirmizî (hadis âlimi)
+سِيبَوَيْه|Sîbeveyh (nahiv âlimi)
+قُرَيْش|Kureyş (Hz. Peygamber'in kabilesi) ; Kureyş suresi (106. sure)
+كُوفَة|Kûfe
+مَغْرِب|Mağrib (Kuzeybatı Afrika) ; Fas {bugün}
+شَام|Şam bölgesi (Suriye, Lübnan, Ürdün, Filistin)
+دِمَشْق|Dımaşk, Şam
+بَصْرَة|Basra
+بَغْدَاد|Bağdat
+تَيْمِيَّة|(ابن تيمية) İbn Teymiyye
+هَارُون|Harun ; Hz. Harun
+رَزّاق|er-Rezzâk, bolca rızık veren (Allah'ın adı)
+وَهّاب|el-Vehhâb, karşılıksız veren (Allah'ın adı)
+فَتّاح|el-Fettâh, hayır kapılarını açan (Allah'ın adı)
+قَيُّوم|el-Kayyûm, her şeyi ayakta tutan (Allah'ın adı)
+مَرْيَم|Meryem ; Hz. Meryem ; Meryem suresi (19. sure)
+إِسْرَائِيل|İsrail ; Hz. Yakub'un öbür adı (بنو إسرائيل: İsrailoğulları)
+حَنْبَل|Hanbel (أحمد بن حنبل: Ahmed b. Hanbel)
+حَنْبَلِيّ|Hanbelî
+حَنَفِيّ|Hanefî
+فَارِس|Fars ülkesi, İran ; Fâris {kişi adı}
+نَصْرانِيّ|Hristiyan
+يَهُودِيّ|Yahudi
+رُوم|Rumlar, Bizanslılar ; Rûm suresi (30. sure)
+أُسَامَة|Üsâme
+مَحْمُود|Mahmud
+عَمّار|Ammâr
+جَبْرَئِيل|Cebrail
+مِيكَائِيل|Mikâil
+إِسْرافِيل|İsrafil
+رَشِيد|Reşid ; Reşîd (Mısır'da şehir)
+مَدِينِيّ|Medînî
+عِكْرَمَة|İkrime
+عَكْرَمَة|İkrime
+فِرْعَوْن|Firavun
+إِدْرِيس|İdris ; Hz. İdris
+فَاطِمَة|Fatıma
+حِجاز|Hicaz
+مُصْطَفَى|Mustafa
+كِنانَة|Kinâne (Arap kabilesi)
+سَبَأ|Sebe (Yemen'de eski ülke) ; Sebe suresi (34. sure)
+زَكَرِيَّا|Zekeriya ; Hz. Zekeriya
+يَحْيَى|Yahya ; Hz. Yahya
+سُلَيْمَان|Süleyman ; Hz. Süleyman
+نُوح|Nuh ; Hz. Nuh ; Nuh suresi (71. sure)
+لُوط|Lût ; Hz. Lût
+شُعَيْب|Şuayb ; Hz. Şuayb
+إِلْيَاس|İlyas ; Hz. İlyas
+عُزَيْر|Üzeyir
+لُقْمَان|Lokman ; Lokman suresi (31. sure)
+يَاسِين|Yasin ; Yâsîn suresi (36. sure)
+بِلَال|Bilal
+عُمْرَة|umre
+إِبْلِيس|İblis, şeytan
+لَيْلَى|Leyla
+رَجَب|recep ayı ; Recep {kişi adı}
+زَيْنَب|Zeynep
+خَدِيجَة|Hatice
+تَوراة|Tevrat
+زَبُور|Zebur
+إِنْجِيل|İncil
+سُهَيْل|Süheyl ; Süheyl yıldızı
+خَزْرَج|Hazrec (Medine'de kabile)
+أَوْس|Evs (Medine'de kabile)
+عُزَّى|Uzzâ (cahiliye putu)
+اللَّات|Lât (cahiliye putu)
+جُمادَى|cemâziye'l-ûlâ ya da cemâziye'l-âhire (kamerî ay)
+جاحِظ|Câhiz (edebiyatçı)
+غَزالِيّ|Gazzâlî (âlim)
+هَمَدَان|Hemedan (İran'da şehir)
+هَمْدَان|Hemdân (Yemen kabilesi)
+أَنْدَلُس|Endülüs
+أَصْبَهَانِيّ|İsfahanlı ; İsfahânî
+خُراسان|Horasan
+حَبَش|Habeşliler
+حَبَشَة|Habeşistan
+جَلالَة|yücelik (لفظ الجلالة: "Allah" sözü)
+مُقْرِئ|Kur'an okutan, kıraat hocası
+بَدَوِيّ|bedevi, göçebe
+تَصَوُّف|tasavvuf
+تابِعِيّ|sahabeyi görmüş Müslüman, tâbiî {hadis}
+كُوَيْت|Kuveyt
+تُونِس|Tunus
+يُونَان|Yunanlılar ; Yunanistan
+عَطّار|Attâr ; aktar, koku satan
+مَجُوس|Mecusiler, ateşe tapanlar
+بُول|-
+حَلَب|Halep
+قُدْس|Kudüs
+فُرات|Fırat
+دِجْلَة|Dicle
+نَجْرَان|Necran
+قُرْطُبَة|Kurtuba (Córdoba)
+إِشْبِيلِيَة|İşbiliye (Sevilla)
+ثُرَيّا|Ülker yıldız kümesi ; Süreyya {kişi adı}
+حَوَّاء|Havva
+حَضْرَمَوْت|Hadramut (Yemen'de bölge)
+عَرَفات|Arafat
+يَأْجُوج|Ye'cûc
+مَأْجُوج|Me'cûc
+خَلْدُون|(ابن خلدون) İbn Haldun
+حِمْص|Humus (Suriye'de şehir)
+تِهَامَة|Tihâme (Kızıldeniz kıyısı)
+أُرْدُنّ|Ürdün
+عَمَّان|Amman
+عُمَان|Umman
+سِينا|(ابن سينا) İbn Sina ; Sina
+أَضْحَى|kurban (عيد الأضحى: Kurban Bayramı)
+قادِسِيَّة|Kâdisiye (savaşın yapıldığı yer)
+يَرْمُوك|Yermük (savaşın yapıldığı yer)
+هِرَقْل|Herakleios (Bizans imparatoru)
+كِسْرَى|Kisra (Sasani hükümdarı)
+قَيْصَر|kayser, Bizans imparatoru
+سَمَرْقَنْد|Semerkant
+بَلْخ|Belh (Afganistan'da şehir)
+مَرْو|Merv (Horasan'da şehir)
+نَيْسابُور|Nîşâbur
+نَيْسابُورِيّ|Nîsâbûrî, Nişaburlu
+هَرَاة|Herat
+قُرْبان|kurban ; Allah'a yakınlaştıran şey
+قَابِيل|Kabil
+هَابِيل|Habil
+جَوْزاء|İkizler burcu
+زَقُّوم|zakkum (cehennem ağacı)
+سَقَر|Sekar (cehennemin adı)
+قِبْطِيّ|Kıptî, Mısırlı
+بِلْقِيس|Belkıs
+كَنْعَان|Kenan
+بَابِل|Babil
+حِراء|Hira
+تُرْك|Türkler
+تَتَر|Tatarlar
+أَذَرْبَيْجَان|Azerbaycan
+قَرْمَطِيّ|Karmatî
+صَنْعَاء|San'a
+جُرْجَان|Cürcan
+جُرْجَانِيّ|Cürcânî
+طَرَابُلُس|Trablus
+حُدَيْبِيَة|Hudeybiye
+أُحُد|Uhud
+يَثْرِب|Yesrib (Medine'nin eski adı)
+خَيْبَر|Hayber
+مَدِينَة|Medine
+حُنَيْن|Huneyn
+مَسِيح|Mesih, Hz. İsa
+كَعْبَة|Kâbe
+ثَمُود|Semûd kavmi
+مَدْيَن|Medyen
+قارُون|Karun
+هامان|Hâmân
+شافِعِيّ|Şâfiî
+أَرِسْطُو|Aristo
+عِيَاض|İyâz
+سِيرِين|(ابن سيرين) İbn Sîrîn
+نَخَعِيّ|Nehaî
+شَعْبِيّ|Şa'bî
+طَبَرِيّ|Taberî (tefsir ve tarih âlimi)
+طَبَرَانِيّ|Taberânî (hadis âlimi)
+بَيْهَقِيّ|Beyhakî (hadis âlimi)
+نَوَوِيّ|Nevevî (hadis ve fıkıh âlimi)
+سُيُوطِيّ|Süyûtî (âlim)
+زَمَخْشَرِيّ|Zemahşerî (tefsir ve dil âlimi)
+ذَهَبِيّ|Zehebî (hadis ve tarih âlimi)
+رافِعِيّ|Râfiî
+هَيْكَل|Heykel {kişi adı} ; tapınak ; iskelet, yapı
+عُبَيْدالله|Ubeydullah
+عَبْدالرَحْمَن|Abdurrahman
+عَبْدالعَزِيز|Abdülaziz
+عَبْدالمَلِك|Abdülmelik
+عَبْداللّٰه|Abdullah
+مَقْدِسِيّ|Makdisî, Kudüslü
+أَرْناؤُوط|Arnavut ; Arnaût {kişi adı}
+عُبَيْدَة|Ubeyde
+مُسَيَّب|Müseyyeb (سعيد بن المسيب: Saîd b. Müseyyeb)
+حُذَيْفَة|Huzeyfe
+قُتَيْبَة|Kuteybe
+خَبَّاب|Habbâb
+أَرَتّ|(خباب بن الأرت) Habbâb b. Eret
+جُنْدُب|Cündeb
+بُرَيْدَة|Büreyde
+سَلَمَة|Seleme
+عَلْقَمَة|Alkame

@@ -127,8 +127,9 @@ class Hy:
         finally:
             b.close()
 
-    def cevir(self, cumle: str):
-        yield from self.sor(YONERGE + hazirla(cumle))
+    def cevir(self, cumle: str, terimler: dict | None = None):
+        on = "Refer to the following translations:\n" + "\n".join(f"{a} → {b}" for a, b in terimler.items()) + "\n\n" if terimler else ""
+        yield from self.sor(on + YONERGE + hazirla(cumle))
 
     def kapat(self):
         self.p.terminate()
@@ -147,7 +148,7 @@ class Nllb:
         self.model = ctranslate2.Translator(str(yol), device="cpu", compute_type="int8", intra_threads=CEKIRDEK)
         self.tok = Tokenizer.from_file(str(yol / "tokenizer.json"))
 
-    def cevir(self, cumle: str):
+    def cevir(self, cumle: str, terimler: dict | None = None):  # NLLB terim almaz
         girdi = ["arb_Arab"] + self.tok.encode(hazirla(cumle), add_special_tokens=False).tokens + ["</s>"]
         s = self.model.translate_batch([girdi], target_prefix=[["tur_Latn"]], beam_size=4, max_decoding_length=512, no_repeat_ngram_size=4)
         yield self.tok.decode([self.tok.token_to_id(x) for x in s[0].hypotheses[0][1:]]).replace(" &amp; apos; ", "'").strip()

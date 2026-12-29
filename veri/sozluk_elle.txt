@@ -1,0 +1,1264 @@
+# Elle yazılmış maddeler; otomatik çeviriyi ezer. kelime|tür|anlam ; anlam …   {nahiv} {fıkıh} {hadis} {eski} {bugün} alan/dönem işaretidir.
+فِي|edat|içinde, -de ; hakkında ; sebebiyle
+مِن|edat|-den, -dan ; bir kısmı ; -den dolayı
+مَن|zamir|kim ; -en kimse
+عَلَى|edat|üzerinde, üzerine ; -e karşı, aleyhine ; -e göre ; -mesi gerekir (birine düşer)
+أَنَّ|bağlaç|ki, -dığı
+أَنْ|bağlaç|-mek, -mesi
+إِنَّ|edat|şüphesiz, gerçekten
+إِنْ|bağlaç|eğer, -se ; değil (olumsuzluk) {eski}
+قال|fiil|demek, söylemek ; görüşünde olmak (قال بـ)
+بِن|ad|oğlu
+اِبْن|ad|oğul
+اللّٰه|özel|Allah
+عَن|edat|-den, -dan ; hakkında ; -den rivayetle {hadis}
+لا|edat|hayır ; değil, -mez, -me ; hiçbir … yok
+كان|fiil|olmak, idi ; bulunmak, var olmak
+ما|edat|şey, -dığı şey ; ne? ; değil, -medi ; -dığı sürece
+هٰذا|zamir|bu
+إِلَى|edat|-e, -a ; -e kadar
+أَب|ad|baba ; ata
+لِ|edat|için ; -in, -e ait ; -sin diye
+ذٰلِكَ|zamir|şu, o ; bu (anılan)
+هُوَ|zamir|o
+هِيَ|zamir|o (dişil)
+هُم|zamir|onlar
+أَنْتَ|zamir|sen
+نَحْنُ|zamir|biz
+بِ|edat|ile ; -de ; sebebiyle ; -e yemin olsun
+قَوْل|ad|söz ; görüş
+أَو|bağlaç|veya, ya da ; yahut … -inceye kadar {nahiv}
+الَّذِي|zamir|-en, -an ; ki o
+لَم|edat|-medi, -madı
+لَن|edat|asla -meyecek
+قَدْ|edat|gerçekten (geçmiş fiille) ; bazen, belki (geniş zamanla)
+ثُمَّ|bağlaç|sonra, ardından ; üstelik
+ثَمَّ|zarf|orada, işte orası
+غَيْر|ad|başka ; -den başka ; değil, -siz
+حَدِيث|ad|hadis ; söz, konuşma ; haber
+حَدِيث|sıfat|yeni ; modern {bugün}
+إِذا|bağlaç|-dığı zaman, -ince ; bir de baktı ki
+إِذ|bağlaç|hani, -dığı zaman ; çünkü
+سَلَّم|fiil|selam vermek ; teslim etmek ; esenlik vermek ; kabul etmek (bir görüşü)
+صَلَّى|fiil|namaz kılmak ; salat etmek, rahmet etmek ; dua etmek
+إِلّا|edat|-den başka, hariç ; ancak
+تَعالَى|fiil|yüce olmak ; "gel!" (تعالَ)
+ذَكَر|fiil|anmak, zikretmek ; söylemek, belirtmek ; hatırlamak
+ذَكَر|ad|erkek ; erkeklik uzvu
+أَكَل|fiil|yemek
+كُلّ|ad|her ; hepsi, bütün
+بَعْض|ad|bazı, bir kısım ; biri, -den biri
+بَيْنَ|ad|arasında
+كِتاب|ad|kitap ; yazılı belge, mektup ; Kur'an, ilahî kitap ; ana bölüm (fıkıh kitaplarında) {fıkıh}
+كَما|bağlaç|gibi, -dığı gibi
+مَع|edat|ile, birlikte ; -e rağmen
+بَعْد|ad|sonra ; daha, henüz
+قَبْل|ad|önce
+عِنْد|ad|yanında ; -e göre, nezdinde ; -dığı sırada
+مَعْنَى|ad|anlam ; kavram, nitelik
+رَسُول|ad|elçi ; peygamber
+رَوَى|fiil|rivayet etmek, nakletmek ; suya kandırmak
+أَمْر|ad|iş, mesele, durum ; emir, buyruk
+أَيّ|ad|hangi ; herhangi bir
+أَي|edat|yani
+أَوَّل|sıfat|ilk, birinci ; önceki ; baş
+مال|ad|mal, servet ; para
+مال|fiil|eğilmek, meyletmek ; yan çizmek, sapmak
+أَهْل|ad|aile, ev halkı ; ehil, layık ; halk, mensup
+لَيْسَ|fiil|değil, yoktur
+أَمّا|edat|-e gelince ; ise
+إِمّا|bağlaç|ya … ya da
+نَبِيّ|ad|peygamber
+رَجُل|ad|adam, erkek ; kişi
+رِجْل|ad|ayak ; bacak
+شَيْء|ad|şey
+حُكْم|ad|hüküm, karar ; yargı ; yönetim, iktidar
+نَحْو|ad|gibi, benzeri ; yön, -e doğru ; yaklaşık ; nahiv, sözdizimi ilmi {nahiv}
+عِلْم|ad|ilim, bilgi ; bilme ; bilim {bugün}
+عَلَم|ad|özel ad {nahiv} ; bayrak, sancak ; işaret, simge ; büyük dağ {eski} ; tanınmış kişi
+قَبِل|fiil|kabul etmek ; razı olmak
+فِعْل|ad|iş, eylem ; fiil {nahiv}
+نَفْس|ad|nefis, can ; kendisi ; aynı ; kişi, kimse
+نَفَس|ad|nefes, soluk
+أَحَد|ad|biri ; hiç kimse (olumsuzda) ; bir, tek ; pazar günü (يوم الأحد)
+أُحُد|özel|Uhud
+لَو|bağlaç|eğer -seydi ; keşke ; -se bile
+لَوْلا|bağlaç|eğer olmasaydı ; -meli değil miydi
+عَلِم|fiil|bilmek ; öğrenmek, haberi olmak
+عَلَّم|fiil|öğretmek ; işaretlemek
+سَنَة|ad|yıl, sene ; kıtlık {eski}
+سِنَة|ad|uyuklama, dalma
+سُنَّة|ad|sünnet, Peygamber'in yolu ; âdet, yol ; farz olmayan ibadet {fıkıh}
+قَرَأ|fiil|okumak ; (birinden) ders okumak
+إِنَّما|edat|ancak, yalnızca
+اِسْم|ad|isim, ad ; isim (kelime türü) {nahiv}
+آيَة|ad|ayet ; delil, işaret ; mucize
+يَوْم|ad|gün ; vakit, devir ; savaş günü {eski}
+مِثْل|ad|gibi, benzer ; eş, denk
+مَثَل|ad|misal, örnek ; atasözü ; durum, nitelik
+وَجْه|ad|yüz ; yön, taraf ; sebep, açıklama tarzı ; zât, rıza (وجه الله)
+صَلاة|ad|namaz ; dua ; salat, rahmet
+حَتَّى|edat|-e kadar ; hatta, bile ; -sin diye
+إِمام|ad|imam ; önder ; büyük âlim
+أَمام|ad|ön, önünde
+آخَر|sıfat|başka, diğer
+آخِر|ad|son, sonuncu
+عُمْر|ad|ömür, yaş
+عُمَر|özel|Ömer
+عَمْرو|özel|Amr
+كَلام|ad|söz, konuşma ; kelam ilmi ; cümle, anlamlı söz {nahiv}
+واحِد|ad|bir, tek ; biri
+أَراد|fiil|istemek, dilemek ; kastetmek
+وَلَد|ad|çocuk, evlat ; oğul
+وَلَد|fiil|doğurmak ; doğmak (edilgen: وُلِدَ) ; babası olmak
+جَعَل|fiil|kılmak, yapmak ; koymak ; saymak ; -meye başlamak
+مُسْلِم|ad|Müslüman
+مُسْلِم|sıfat|Müslüman ; teslim olan
+ناس|ad|insanlar, halk
+رَضِي|fiil|razı olmak, hoşnut olmak ; kabul etmek
+كَثِير|ad|çok ; birçok
+كَثِير|sıfat|çok
+صاحِب|ad|sahip ; arkadaş ; müellif (kitap adıyla) ; bir imamın öğrencisi {fıkıh}
+جاز|fiil|caiz olmak ; mümkün olmak ; geçmek
+رِوايَة|ad|rivayet, nakil ; roman {bugün}
+رَبّ|ad|Rab ; sahip, efendi
+رُبَّ|edat|nice, bazen
+عَمَل|ad|iş, amel ; çalışma ; âmil olma, etki {nahiv}
+حَدَث|fiil|meydana gelmek, olmak
+حَدَّث|fiil|anlatmak ; hadis rivayet etmek
+حَدَث|ad|olay ; abdestsizlik hâli {fıkıh} ; genç
+حُسْن|ad|güzellik, iyilik
+حَسَن|sıfat|güzel, iyi ; hasen (hadis derecesi) {hadis}
+حَسَن|özel|Hasan
+فَتْح|ad|açma ; fetih ; zafer ; üstün hareke {nahiv}
+جاء|fiil|gelmek ; getirmek (جاء بـ)
+حَقّ|ad|hak ; gerçek, doğru ; pay ; Hak, Allah
+زَيْد|özel|Zeyd
+يَحْيَى|özel|Yahya
+حال|ad|hâl, durum ; hâl (cümle ögesi) {nahiv} ; şimdiki zaman {nahiv}
+ثانِي|sıfat|ikinci
+ثالِث|sıfat|üçüncü
+رابِع|sıfat|dördüncü
+دَلِيل|ad|delil, kanıt ; kılavuz, rehber
+سَلام|ad|selam ; esenlik, barış
+خِلاف|ad|görüş ayrılığı ; aksi, zıddı ; muhalefet
+باب|ad|kapı ; bölüm, konu ; tür, çeşit
+رَحِم|fiil|merhamet etmek, acımak
+رَحِم|ad|rahim ; akrabalık bağı
+بَل|bağlaç|aksine, bilakis ; hatta
+وَجَد|fiil|bulmak ; hissetmek ; kızmak, üzülmek {eski}
+صَحِيح|sıfat|doğru ; sağlam, sağlıklı ; sahih {hadis}
+أَيْض|zarf|de, dahi ; yine (أيضًا)
+شَيْخ|ad|yaşlı, ihtiyar ; hoca, üstat ; reis
+أَتَى|fiil|gelmek ; getirmek (أتى بـ) ; yapmak
+آتَى|fiil|vermek
+وَصَل|fiil|ulaşmak, varmak ; bağlamak, birleştirmek ; ilgi göstermek (akrabaya)
+طَرِيق|ad|yol ; yöntem ; rivayet yolu {hadis}
+عَرَف|fiil|bilmek, tanımak ; itiraf etmek
+عَرَّف|fiil|tanıtmak ; tanımlamak ; belirli kılmak {nahiv}
+دِين|ad|din ; ceza, karşılık (يوم الدين) ; itaat
+دَيْن|ad|borç
+يَد|ad|el ; güç, kudret ; nimet, iyilik ; zilyetlik {fıkıh}
+قَدَّم|fiil|öne almak ; sunmak ; önceden yapmak
+قَدِم|fiil|gelmek, dönmek (yolculuktan)
+قَدَم|ad|ayak
+أَصْل|ad|kök, asıl ; temel, esas ; kural ; soy
+خَبَر|ad|haber ; yüklem {nahiv} ; hadis, rivayet {hadis}
+دار|ad|ev, yurt ; ülke
+دار|fiil|dönmek, dolaşmak
+يا|edat|ey!
+قُرْآن|özel|Kur'an
+أَخَذ|fiil|almak ; tutmak, yakalamak ; -e başlamak ; benimsemek (أخذ بـ)
+سَمِع|fiil|işitmek, duymak ; dinlemek
+دَلّ|fiil|göstermek, delalet etmek ; yol göstermek
+قَلْب|ad|kalp, gönül ; çevirme, ters çevirme ; öz, orta
+بِكْر|ad|bakire ; ilk çocuk
+بَكْر|özel|Bekir
+مَسْأَلَة|ad|mesele, soru ; isteme, dilenme {eski}
+حَرْف|ad|harf ; edat, harf {nahiv} ; kenar, uç {eski} ; okuyuş (kıraat)
+زاد|fiil|artmak ; artırmak, eklemek
+زاد|ad|azık
+رَحْمٰن|özel|Rahman, çok merhametli
+دَخَل|fiil|girmek ; zifafa girmek (دخل بـ) {fıkıh}
+صِفَة|ad|nitelik, özellik ; sıfat {nahiv}
+خَرَج|fiil|çıkmak ; baş kaldırmak (خرج على)
+رَدّ|ad|geri verme ; cevap, reddiye ; geri çevirme
+رَدّ|fiil|geri vermek ; geri çevirmek ; cevap vermek
+جَمَع|fiil|toplamak ; birleştirmek ; iki namazı birleştirmek {fıkıh}
+جَمْع|ad|toplama ; topluluk ; çoğul {nahiv}
+مَذْهَب|ad|mezhep ; görüş ; gidiş yolu
+أَرْض|ad|yer, yeryüzü ; toprak, arazi
+عَبْد|ad|kul ; köle
+وَقَع|fiil|düşmek ; meydana gelmek ; bulunmak
+سَأَل|fiil|sormak ; istemek
+حَيْثُ|bağlaç|-dığı yer ; bakımından ; çünkü, zira
+بَيان|ad|açıklama ; açık ifade ; beyan ilmi
+خَيْر|ad|iyilik, hayır ; mal {eski}
+خَيْر|sıfat|daha hayırlı, en iyi
+عَدَم|ad|yokluk ; -meme, olmama
+ظاهِر|ad|görünen, açık ; dış, dış anlam ; zahir (usul terimi) {fıkıh}
+أَخْبَر|fiil|haber vermek, bildirmek ; rivayet etmek (أخبرنا) {hadis}
+دُون|ad|-den aşağı ; -den başka ; olmaksızın ; önünde, berisinde
+سَبَب|ad|sebep ; araç, vesile ; ip {eski}
+مَوْضِع|ad|yer ; konu
+جُمْلَة|ad|cümle {nahiv} ; bütün, toplam ; topluluk
+مُراد|ad|kastedilen, maksat ; istenen
+باقِي|ad|kalan, geri kalan ; kalıcı
+لَفْظ|ad|söz, kelime ; telaffuz
+كَوْن|ad|oluş, -dığı ; evren
+كَذا|zarf|böyle ; şöyle şöyle, şu kadar
+وَجَب|fiil|gerekmek, vacip olmak ; düşmek {eski}
+أَوْلَى|sıfat|daha layık, daha uygun
+أُولَى|sıfat|ilk, birinci (dişil)
+أَم|bağlaç|yoksa, veya
+كَثُر|fiil|çoğalmak, çok olmak
+ماء|ad|su ; meni {fıkıh}
+فَصْل|ad|bölüm ; ayırma ; mevsim
+فَضْل|ad|lütuf, ihsan ; üstünlük, fazilet ; artan, fazla
+مُؤْمِن|ad|mümin, inanan
+عَشَرَة|ad|on
+صَحّ|fiil|doğru olmak ; sahih olmak ; geçerli olmak {fıkıh} ; iyileşmek
+قَوْم|ad|topluluk, kavim ; bazı kimseler ; erkekler {eski}
+قَتَل|fiil|öldürmek
+شَرْط|ad|şart, koşul ; şart cümlesi {nahiv}
+عَنَى|fiil|kastetmek, anlamına gelmek ; ilgilendirmek
+حُجَّة|ad|delil, kanıt ; hüccet (güvenilir ravi) {hadis}
+دَعا|fiil|çağırmak ; dua etmek ; adlandırmak
+تَفَرُّد|ad|tek kalma ; tek başına rivayet {hadis}
+اِخْتَلَف|fiil|görüş ayrılığına düşmek ; farklı olmak ; gidip gelmek
+نَزَل|fiil|inmek ; konaklamak ; (ayet) nazil olmak
+أَنْزَل|fiil|indirmek ; misafir etmek
+قام|fiil|kalkmak, ayakta durmak ; yerine getirmek (قام بـ) ; -e kalkışmak
+خَلْق|ad|yaratma ; yaratılanlar, insanlar
+خُلُق|ad|ahlak, huy
+خَلَق|fiil|yaratmak
+ذُو|ad|sahibi, -li
+بَيْت|ad|ev ; beyit ; Kâbe (البيت)
+جَلّ|fiil|yüce olmak
+جَمِيع|ad|hepsi, bütün
+عَيْن|ad|göz ; pınar, kaynak ; bir şeyin kendisi, zâtı ; mal, somut eşya {fıkıh} ; casus ; altın para {eski} ; ileri gelen kimse
+آل|ad|aile, soy, yakınlar
+نَصّ|ad|metin ; açık hüküm, nas {fıkıh} ; açıkça belirtme
+ذَهَب|fiil|gitmek ; görüşünde olmak (ذهب إلى) ; götürmek (ذهب بـ) ; yok olmak
+ذَهَب|ad|altın
+بَقِي|fiil|kalmak ; geriye kalmak
+هُنا|zarf|burada
+هُناكَ|zarf|orada ; vardır
+سَمَّى|fiil|adlandırmak ; besmele çekmek {fıkıh}
+هَل|edat|mı, mi?
+حَمَل|fiil|taşımak, yüklenmek ; gebe kalmak ; yormak, yorumlamak (حمل على) ; saldırmak
+بَنَى|fiil|bina etmek, kurmak ; dayandırmak ; evlenmek (بنى بـ) {eski} ; mebni kılmak {nahiv}
+لُغَة|ad|dil ; lehçe, söyleyiş {eski} ; sözlük anlamı (لغةً)
+صار|fiil|olmak, haline gelmek ; varmak
+تَحْقِيق|ad|gerçekleştirme ; inceleme, doğruluğunu ortaya koyma ; eser neşri, tahkik
+عالِم|ad|âlim, bilgin ; bilen
+عالَم|ad|âlem, evren, dünya
+عِلَّة|ad|illet, gerekçe {fıkıh} ; hastalık ; gizli kusur {hadis}
+رَفَع|fiil|kaldırmak, yükseltmek ; ötre okumak {nahiv} ; Peygamber'e nispet etmek {hadis}
+رَفْع|ad|kaldırma, yükseltme ; merfu olma, ötre {nahiv} ; Peygamber'e nispet {hadis}
+عاد|fiil|dönmek ; tekrar etmek ; hasta ziyaret etmek
+عاد|özel|Âd kavmi
+أَعاد|fiil|geri vermek ; tekrarlamak, yeniden yapmak
+قِراءَة|ad|okuma ; kıraat, okuyuş
+شاء|fiil|dilemek, istemek
+شاة|ad|koyun, davar
+عِزّ|ad|izzet, güç, şeref
+إِيمان|ad|iman, inanma
+يَمِين|ad|yemin ; sağ, sağ el
+سُورَة|ad|sure
+مَعْرِفَة|ad|bilme, tanıma ; belirli isim {nahiv}
+إِسْناد|ad|sened zinciri {hadis} ; dayandırma ; yüklem–özne bağı {nahiv}
+لَزِم|fiil|gerekmek ; ayrılmamak, bağlı kalmak ; lazım gelmek
+حَقِيقَة|ad|gerçek, hakikat ; sözün asıl anlamı (mecazın zıddı)
+وَقْت|ad|vakit, zaman
+أَثَر|ad|iz, etki ; sahabe sözü, eser {hadis}
+وَصَف|fiil|nitelemek, tarif etmek
+نَظَر|ad|bakış ; düşünme, inceleme ; itiraz payı (فيه نظر)
+نَظَر|fiil|bakmak ; düşünmek, incelemek ; beklemek {eski}
+قِسْم|ad|kısım, bölüm
+قَسَم|ad|yemin
+فَعَل|fiil|yapmak
+أَرْبَع|ad|dört
+ثَلاث|ad|üç
+سَبْع|ad|yedi
+سَبُع|ad|yırtıcı hayvan
+كَلِمَة|ad|kelime ; söz
+مَلِك|ad|kral, hükümdar
+مُلْك|ad|hükümranlık, egemenlik
+مِلْك|ad|mülk, mülkiyet
+مَلَك|ad|melek
+مَلَك|fiil|sahip olmak ; hükmetmek
+جَماعَة|ad|topluluk, cemaat ; cemaatle (جماعةً)
+خَلْف|ad|arka ; ardında
+خَلَف|ad|sonraki nesil ; halef
+نَقَل|fiil|nakletmek, aktarmak ; taşımak
+اِنْتَهَى|fiil|bitmek ; varmak ; vazgeçmek ; "alıntı bitti" (انتهى)
+كَأَنَّ|edat|sanki, gibi
+مَدِينَة|ad|şehir ; Medine (المدينة)
+أُمَّة|ad|ümmet, topluluk ; millet
+أَمَة|ad|cariye, kadın köle
+خالَف|fiil|aykırı davranmak ; ayrı görüşte olmak
+دُنْيا|ad|dünya ; daha yakın, en aşağı
+أَخ|ad|erkek kardeş ; din kardeşi, dost
+كافِر|ad|kâfir, inkâr eden ; nankör
+أُمّ|ad|anne ; asıl, kaynak
+عَدَد|ad|sayı ; sayıca
+حَجَر|ad|taş
+حَجْر|ad|kısıtlama, hacir {fıkıh}
+حِجْر|ad|kucak ; akıl {eski} ; Hicr
+فِرْقَة|ad|fırka, grup
+سِرّ|ad|sır ; gizli
+نِساء|ad|kadınlar
+نَوْع|ad|tür, çeşit
+قَدَّر|fiil|takdir etmek ; ölçmek, tahmin etmek ; gizli varsaymak {nahiv}
+قَدَر|ad|kader ; miktar, ölçü
+قَدْر|ad|miktar, ölçü ; değer, kıymet
+قَدَر|fiil|gücü yetmek ; daraltmak (rızkı)
+مَسْجِد|ad|mescit, cami ; secde yeri
+حَذْف|ad|düşürme, hazfetme {nahiv}
+مَرَّة|ad|kere, defa
+رَجَع|fiil|dönmek ; geri almak (sözünü) ; kaynaklanmak (رجع إلى)
+نافِع|sıfat|faydalı
+رَأْي|ad|görüş ; akıl yürütme, re'y {fıkıh}
+رَأَى|fiil|görmek ; görüşünde olmak ; rüyada görmek
+أَرَى|fiil|göstermek
+كَيْفَ|zarf|nasıl
+أَلَّف|fiil|eser yazmak ; birleştirmek, ısındırmak
+أَلْف|ad|bin
+نَسِي|fiil|unutmak ; terk etmek
+عَقْل|ad|akıl ; diyet {fıkıh}
+إِنْسان|ad|insan
+بَلَغ|fiil|ulaşmak ; ergenliğe ermek {fıkıh} ; haberi gelmek (بلغني)
+نار|ad|ateş ; cehennem
+فاعِل|ad|özne {nahiv} ; yapan, eden
+أَمْكَن|fiil|mümkün olmak
+مات|fiil|ölmek
+لَفَظ|fiil|söylemek, telaffuz etmek ; dışarı atmak
+جَواب|ad|cevap ; şartın cevabı {nahiv}
+ضَمّ|ad|ekleme, birleştirme ; ötre {nahiv}
+ضَمّ|fiil|eklemek, birleştirmek ; ötre okumak {nahiv}
+شَرَح|fiil|açıklamak ; genişletmek (göğsü)
+شَرْح|ad|şerh, açıklama
+تَفْسِير|ad|açıklama ; tefsir
+دَلالَة|ad|gösterme, delalet
+حَدّ|ad|sınır ; tanım ; had cezası {fıkıh} ; keskin ağız
+طَلاق|ad|boşama
+مَحَلّ|ad|yer ; cümledeki konum {nahiv} ; dükkân {bugün}
+وُجُود|ad|varlık, bulunma
+طَلَب|fiil|istemek ; aramak
+طَلَب|ad|isteme, arama ; talep
+أَجْل|ad|sebep (لأجل: için)
+أَجَل|ad|süre, vade ; ecel
+اِخْتِلاف|ad|görüş ayrılığı ; farklılık ; gidip gelme
+سَبِيل|ad|yol ; Allah yolu, cihad (في سبيل الله)
+صُورَة|ad|biçim, şekil ; suret, resim ; durum, örnek mesele {fıkıh}
+قِياس|ad|kıyas {fıkıh} ; ölçme ; kurallılık {nahiv}
+شاعِر|ad|şair
+مُؤَلِّف|ad|yazar, müellif
+مَرّ|fiil|geçmek ; uğramak
+مُرّ|sıfat|acı
+زَوْج|ad|eş, koca ; çift ; tür
+رَأْس|ad|baş ; başkan ; uç, tepe
+ضَمِير|ad|zamir {nahiv} ; iç, vicdan
+حِين|ad|zaman, vakit ; -dığı zaman
+عِبادَة|ad|ibadet, kulluk
+تارِيخ|ad|tarih
+تَرَك|fiil|bırakmak, terk etmek ; miras bırakmak
+جَواز|ad|caiz olma ; mümkün olma ; pasaport {bugün}
+مِثال|ad|örnek, misal
+حَياة|ad|hayat, yaşam
+فَهِم|fiil|anlamak
+جَنَّة|ad|cennet ; bahçe
+جِنَّة|ad|cinler ; delilik
+جُنَّة|ad|kalkan
+تَقْدِير|ad|takdir, ölçü ; varsayılan gizli unsur {nahiv}
+سُبْحان|ad|tenzih ederim, eksiklikten uzaktır
+أَخْرَج|fiil|çıkarmak ; hadisi senediyle nakletmek {hadis}
+مُسْنَد|sıfat|senedi Peygamber'e ulaşan {hadis} ; yüklem {nahiv} ; müsned (kitap türü)
+إِجْماع|ad|icma, âlimlerin söz birliği {fıkıh}
+حَرَم|ad|harem, dokunulmaz bölge
+وَلِي|fiil|yakın olmak, izlemek ; yönetimini üstlenmek
+وَلِيّ|ad|veli, dost ; koruyucu ; velayet sahibi {fıkıh}
+بَيْع|ad|satış, alım satım
+سَماء|ad|gök ; yağmur {eski}
+سَماع|ad|işitme ; hocadan duyarak alma {hadis}
+عَظِيم|sıfat|büyük, ulu
+زِيادَة|ad|artış, fazlalık ; ek
+جُزْء|ad|parça, bölüm ; cüz
+مَفْعُول|ad|nesne, tümleç {nahiv} ; yapılmış
+سَبَق|fiil|geçmek, önde olmak ; daha önce geçmek (söz)
+إِثْبات|ad|kanıtlama ; olumlu kılma, var kabul etme
+مَكان|ad|yer, mekân
+أَظْهَر|fiil|açığa çıkarmak, göstermek
+مَصْدَر|ad|kaynak ; mastar {nahiv}
+بَقَر|ad|sığır
+عام|ad|yıl
+عامّ|sıfat|genel ; umumi
+كَسْر|ad|kırma ; esre {nahiv} ; kesir
+أَحَبّ|fiil|sevmek
+كَبِير|sıfat|büyük ; yaşlı
+لَيْل|ad|gece
+خاصّ|sıfat|özel ; has
+قَطْع|ad|kesme ; kesinlik
+كَرِيم|sıfat|cömert ; değerli, soylu
+أَشار|fiil|işaret etmek ; tavsiye etmek (أشار على)
+تَبِع|fiil|izlemek, uymak
+صَحابَة|ad|sahabe, Peygamber'in arkadaşları
+فَقِيه|ad|fakih, fıkıh âlimi
+مَوْت|ad|ölüm
+حاجَة|ad|ihtiyaç ; iş
+قَصَد|fiil|yönelmek ; kastetmek, niyet etmek
+مَذْكُور|sıfat|anılan, sözü edilen
+مَعْرُوف|sıfat|bilinen ; iyilik, uygun olan ; Ma'ruf {kişi adı}
+مَنْع|ad|engelleme, yasaklama ; tenvin almama {nahiv}
+جِهَة|ad|yön, taraf ; bakım, açı
+شَهْر|ad|ay (30 gün)
+تَشْبِيه|ad|benzetme, teşbih
+سَيِّد|ad|efendi ; bay {bugün}
+وَضْع|ad|koyma ; durum ; dilde anlam verme ; hadis uydurma {hadis}
+صِحَّة|ad|doğruluk ; sağlık ; geçerlilik {fıkıh}
+نِسْبَة|ad|ilgi, bağ ; oran ; -e göre (بالنسبة إلى)
+تَعْرِيف|ad|tanım ; belirli kılma {nahiv}
+نَفْي|ad|olumsuzluk {nahiv} ; reddetme ; sürgün
+وَقْف|ad|durma ; vakıf ; okumada duruş
+قِيمَة|ad|değer, kıymet
+خِطاب|ad|hitap, söz ; ikinci şahıs {nahiv} ; mektup {bugün}
+عَمِل|fiil|yapmak, çalışmak ; etki etmek, amel etmek {nahiv}
+قاضِي|ad|kadı, yargıç
+شَهِد|fiil|tanıklık etmek ; hazır bulunmak
+ضَرْب|ad|vurma ; tür, çeşit ; çarpma
+ضَرَب|fiil|vurmak ; örnek vermek (ضرب مثلا) ; yolculuk etmek (ضرب في الأرض) ; çarpmak
+قَصْر|ad|kısaltma ; saray ; yolcunun namazı kısaltması {fıkıh}
+واجِب|ad|vacip, gerekli {fıkıh} ; görev
+قَضَى|fiil|hüküm vermek ; yerine getirmek, bitirmek ; kaza etmek {fıkıh} ; ölmek (قضى نحبه)
+قَضاء|ad|hüküm, yargı ; kaza etme {fıkıh} ; ilahî takdir
+لِسان|ad|dil ; lisan
+وُجُوب|ad|gereklilik, vacip olma {fıkıh}
+أَصاب|fiil|isabet etmek, başına gelmek ; doğruyu bulmak ; elde etmek
+ثابِت|sıfat|sabit ; kesinleşmiş
+اِمْرَأَة|ad|kadın ; eş, karı
+سَواء|ad|eşit, fark etmez ; orta, doğru
+بَلَد|ad|ülke, belde
+وافَق|fiil|uygun düşmek ; aynı görüşte olmak
+حَجّ|ad|hac
+زَعَم|fiil|iddia etmek, ileri sürmek ; demek {eski}
+دَم|ad|kan ; kurban cezası (hacda) {fıkıh}
+غَرِيب|sıfat|garip, yabancı ; tek raviden gelen {hadis} ; anlamı az bilinen (kelime)
+عَزِيز|sıfat|güçlü, üstün ; değerli ; nadir ; iki raviden gelen {hadis}
+صَدَّق|fiil|doğrulamak, tasdik etmek
+غُسْل|ad|boy abdesti, gusül {fıkıh} ; yıkanma
+حَصَل|fiil|meydana gelmek ; elde etmek (حصل على)
+ظَنّ|fiil|sanmak ; kesin bilmek {eski}
+ظَنّ|ad|zan, sanı
+مَقام|ad|makam, yer ; konum
+ثَوْب|ad|elbise ; kumaş
+قُوَّة|ad|güç, kuvvet
+عَذاب|ad|azap, işkence
+كَفَر|fiil|inkâr etmek ; nankörlük etmek ; örtmek {eski}
+كَفَّر|fiil|günahını örtmek ; kefaret vermek {fıkıh} ; kâfir saymak
+أَعْطَى|fiil|vermek
+دَفَع|fiil|vermek, ödemek ; itmek, savmak
+اِعْتِبار|ad|dikkate alma ; itibar ; ibret alma ; bakım, açı
+اِقْتَضَى|fiil|gerektirmek ; istemek
+تابِع|ad|uyan, bağlı ; öncekine irabda uyan öge {nahiv}
+فِقْه|ad|fıkıh ; anlayış
+نَهْي|ad|yasaklama, nehiy
+نَهَى|fiil|yasaklamak
+بَدا|fiil|görünmek, ortaya çıkmak
+بَدَأ|fiil|başlamak
+رِسالَة|ad|mesaj, mektup ; peygamberlik ; risale, küçük kitap ; tez {bugün}
+قائِل|ad|söyleyen, görüş sahibi
+ظُهْر|ad|öğle ; öğle namazı
+ظَهْر|ad|sırt, arka ; binek {eski}
+ثَبَت|fiil|sabit olmak ; kesinleşmek
+سُكُون|ad|sakinlik ; cezim, harekesizlik {nahiv}
+تَعَلَّق|fiil|ilgili olmak ; bağlanmak
+مَنَع|fiil|engellemek, yasaklamak ; vermemek
+اِنْبَغَى|fiil|gerekmek, yakışmak
+دُخُول|ad|girme ; zifaf {fıkıh}
+قَبِيلَة|ad|kabile
+نَصْب|ad|dikme, kurma ; mansup olma, üstün {nahiv}
+دُعاء|ad|dua ; çağırma
+ذات|ad|zât, kendisi ; sahibi (dişil)
+مَشْهُور|sıfat|ünlü ; yaygın ; meşhur {hadis}
+جِدّ|ad|ciddiyet ; çok (جدًّا)
+جَدّ|ad|dede ; talih, zenginlik {eski}
+اِحْتاج|fiil|ihtiyaç duymak
+جِنْس|ad|cins, tür
+عَصْر|ad|ikindi ; çağ
+بَحْث|ad|araştırma ; konu
+فَرْع|ad|dal ; ayrıntı mesele {fıkıh}
+تَمّ|fiil|tamamlanmak ; gerçekleşmek
+نُسْخَة|ad|nüsha
+عِبارَة|ad|ifade ; ibare
+أَفاد|fiil|fayda vermek ; bildirmek, ifade etmek
+عَهْد|ad|söz, antlaşma ; dönem, zaman
+صَواب|ad|doğru
+سَلَف|ad|önceki nesiller, selef ; peşin ödeme {fıkıh}
+إِلٰه|ad|ilah, tanrı
+آخِرَة|ad|ahiret
+سَقَط|fiil|düşmek ; geçersiz olmak
+سِوَى|ad|-den başka
+شَكّ|ad|şüphe
+عَلامَة|ad|alamet, işaret
+فائِدَة|ad|fayda ; not, bilgi
+قَلِيل|sıfat|az
+تَأْوِيل|ad|yorum, te'vil ; sonuç, akıbet {eski}
+نُور|ad|nur, ışık
+زال|fiil|yok olmak ; hâlâ … -mekte (ما زال)
+مَجاز|ad|mecaz
+حَرَكَة|ad|hareket ; hareke {nahiv}
+اِحْتَمَل|fiil|ihtimali olmak ; katlanmak ; taşımak
+حافِظ|ad|hafız ; hadis hafızı {hadis} ; koruyan
+بِناء|ad|yapı ; mebni olma {nahiv} ; dayanarak (بناءً على)
+جُمْهُور|ad|çoğunluk (âlimlerin çoğu) ; halk
+عَدُوّ|ad|düşman
+باطِل|ad|batıl, boş ; geçersiz {fıkıh}
+حَكَى|fiil|anlatmak, nakletmek ; taklit etmek
+شَأْن|ad|durum, iş ; önem
+مَيِّت|ad|ölü
+طَيِّب|sıfat|temiz, hoş, iyi ; helal
+وَحْد|zarf|yalnız, tek başına
+رَحْمَة|ad|rahmet, merhamet
+سائِر|sıfat|diğer, geri kalan ; bütün ; yürüyen
+بَشَر|ad|insan, insanlar
+خَطَأ|ad|hata, yanlış
+نَعَم|edat|evet
+نَعَم|ad|deve, sığır ve koyun ; hayvanlar
+نِعْم|fiil|ne güzel!
+عَطْف|ad|bağlama, atıf {nahiv} ; şefkat
+بَدَل|ad|karşılık, yerine ; bedel {nahiv}
+أَنْكَر|fiil|inkâr etmek ; kınamak, yadırgamak
+نِكاح|ad|evlilik, nikâh ; cinsel ilişki {eski}
+قِيام|ad|ayakta durma ; kalkma ; gece namazı (قيام الليل)
+مُشْرِك|ad|müşrik, Allah'a ortak koşan
+لَعَلَّ|edat|belki, umulur ki
+رُوح|ad|ruh, can ; Cebrail (الروح)
+ضَعْف|ad|zayıflık
+ضِعْف|ad|kat, misli
+ضَعِيف|sıfat|zayıf ; zayıf {hadis}
+أَمَر|fiil|emretmek
+شاهِد|ad|tanık, şahit ; örnek beyit, delil {nahiv} ; destekleyici rivayet {hadis}
+عَرْض|ad|sunma ; en, genişlik ; mal {eski}
+عِرْض|ad|ırz, namus, şeref
+أَوْجَب|fiil|gerektirmek, vacip kılmak
+سَعَى|fiil|çalışmak, çabalamak ; koşmak ; Safa–Merve arasında yürümek {fıkıh}
+تُوُفِّي|fiil|vefat etmek
+تَوَفَّى|fiil|canını almak ; tam almak
+قِيامَة|ad|kıyamet
+طَرَف|ad|uç, kenar ; taraf
+بَيَّن|fiil|açıklamak
+حَرام|ad|haram, yasak ; dokunulmaz, kutsal (المسجد الحرام)
+شَرّ|ad|kötülük, şer
+أَدَب|ad|edep, terbiye ; edebiyat {bugün}
+حِفْظ|ad|koruma ; ezber
+أَطْلَق|fiil|serbest bırakmak ; kayıtsız söylemek ; ad olarak kullanmak (أطلق على)
+بَعَث|fiil|göndermek ; diriltmek
+أَجاب|fiil|cevap vermek ; kabul etmek (duayı)
+غالِب|ad|çoğunluk, çoğu zaman ; üstün gelen
+مَنْزِلَة|ad|mertebe, konum
+طَعام|ad|yemek, yiyecek ; buğday {eski}
+أَدْرَك|fiil|yetişmek, ulaşmak ; kavramak ; ergen olmak
+حَيّ|ad|canlı, diri ; kabile {eski} ; mahalle {bugün}
+أَدَّى|fiil|yerine getirmek, eda etmek ; yol açmak (أدى إلى)
+أَداء|ad|yerine getirme ; vaktinde kılma {fıkıh} ; rivayeti aktarma {hadis}
+سار|fiil|yürümek, gitmek
+أَجْرَى|fiil|akıtmak ; yürütmek, uygulamak
+أَقام|fiil|ikamet etmek ; ayakta tutmak ; dosdoğru kılmak (namazı)
+أَمِير|ad|emir, komutan ; vali
+عِدَّة|ad|iddet, kadının bekleme süresi {fıkıh} ; sayı ; birkaç
+عُدَّة|ad|hazırlık, donanım
+سَمّ|ad|zehir ; iğne deliği {eski}
+وُضُوء|ad|abdest {fıkıh}
+وَضُوء|ad|abdest suyu {fıkıh}
+غايَة|ad|son nokta, amaç ; son derece (غاية في)
+إِضافَة|ad|isim tamlaması {nahiv} ; ekleme ; ilgi
+مُضاف|ad|tamlanan {nahiv} ; eklenmiş
+مُبْتَدَأ|ad|özne (isim cümlesinde) {nahiv} ; başlangıç
+مَنْصُوب|sıfat|mansup, üstünle biten {nahiv} ; dikilmiş
+مَرْفُوع|sıfat|merfu, ötreyle biten {nahiv} ; Peygamber'e ulaşan {hadis} ; yükseltilmiş
+مَجْرُور|sıfat|mecrur, esreyle biten {nahiv}
+مَجْزُوم|sıfat|meczum, sükûnla biten {nahiv}
+مَوْصُول|sıfat|bağlı ; ilgi zamiri {nahiv} ; senedi kesintisiz {hadis}
+مُضارِع|ad|şimdiki/geniş zaman fiili {nahiv} ; benzer
+ماضِي|ad|geçmiş ; geçmiş zaman fiili {nahiv}
+نَكِرَة|ad|belirsiz isim {nahiv}
+إِعْراب|ad|irab, kelime sonunun değişmesi {nahiv} ; açıkça belirtme
+مَبْنِيّ|sıfat|mebni, sonu değişmeyen {nahiv} ; yapılmış ; dayanan
+مُعْرَب|sıfat|murab, sonu değişen {nahiv}
+تَمْيِيز|ad|ayırt etme ; temyiz {nahiv}
+نَعْت|ad|sıfat {nahiv} ; niteleme
+تَوْكِيد|ad|pekiştirme {nahiv}
+جَرّ|ad|esre, cer {nahiv} ; çekme
+جَزْم|ad|cezim {nahiv} ; kesinlik
+تَنْوِين|ad|tenvin {nahiv}
+طَهارَة|ad|temizlik ; taharet, abdestli olma {fıkıh}
+نَجاسَة|ad|pislik, necaset {fıkıh}
+حَيْض|ad|âdet, hayız {fıkıh}
+نِفاس|ad|lohusalık {fıkıh}
+قُرْء|ad|âdet dönemi veya iki âdet arası temizlik {fıkıh}
+قَرْء|ad|âdet dönemi veya iki âdet arası temizlik {fıkıh}
+رُكُوع|ad|rükû, eğilme {fıkıh}|ر.ك.ع
+سُجُود|ad|secde
+رَكْعَة|ad|rekât
+اِعْتِكاف|ad|itikâf, mescitte ibadetle kalma {fıkıh}|ع.ك.ف
+تَيَمُّم|ad|teyemmüm {fıkıh} ; yönelme {eski}|ي.م.م
+تَشَهُّد|ad|teşehhüd, Tahiyyat okuma {fıkıh}|ش.ه.د
+اِسْتِحْباب|ad|müstehap sayma {fıkıh}|ح.ب.ب
+اِسْتِصْحاب|ad|önceki hükmün sürdüğünü kabul {fıkıh}|ص.ح.ب
+اِسْتِحْسان|ad|istihsan, kıyası bırakıp uygun olanı seçme {fıkıh} ; beğenme|ح.س.ن
+اِجْتِهاد|ad|içtihat {fıkıh} ; çaba
+نِيَّة|ad|niyet
+زَكاة|ad|zekât ; arınma, artma
+صَوْم|ad|oruç
+صِيام|ad|oruç
+عُمْرَة|ad|umre
+كَفّارَة|ad|kefaret {fıkıh}
+نِصاب|ad|nisap, en az miktar {fıkıh}
+دِيَة|ad|diyet {fıkıh}
+قِصاص|ad|kısas {fıkıh}
+قِرْبَة|ad|su kırbası
+قُرْبَة|ad|Allah'a yakınlaştıran iş, ibadet
+صَداق|ad|mehir {fıkıh}
+مَهْر|ad|mehir {fıkıh}
+خُلْع|ad|kadının bedel vererek boşanması {fıkıh}
+ظِهار|ad|zıhar {fıkıh}
+رَهْن|ad|rehin {fıkıh}
+سَلَم|ad|peşin parayla veresiye mal alma {fıkıh}
+رِبا|ad|faiz {fıkıh}
+إِجارَة|ad|kiralama {fıkıh}
+هِبَة|ad|bağış, hibe
+وَصِيَّة|ad|vasiyet
+فَرْض|ad|farz {fıkıh} ; varsayım ; miras payı {fıkıh}
+مَنْدُوب|sıfat|mendup, yapılması iyi olan {fıkıh} ; temsilci {bugün}
+مَكْرُوه|sıfat|mekruh {fıkıh} ; hoş görülmeyen
+مُباح|sıfat|mubah, serbest {fıkıh}
+مُسْتَحَبّ|sıfat|müstehap {fıkıh}
+سَنَد|ad|sened, ravi zinciri {hadis} ; dayanak
+مَتْن|ad|metin {hadis} ; sırt, sağlam yer
+راوِي|ad|ravi, nakleden {hadis}
+مُتَواتِر|sıfat|mütevatir {hadis} ; art arda gelen
+مُرْسَل|sıfat|sahabesi anılmayan rivayet {hadis} ; gönderilen
+مُنْقَطِع|sıfat|senedi kopuk {hadis} ; kesik
+مَوْقُوف|sıfat|sahabe sözü olan {hadis} ; vakfedilmiş ; durdurulmuş
+ثِقَة|ad|güvenilir ravi {hadis} ; güven|و.ث.ق
+مَتْرُوك|sıfat|terk edilmiş ; rivayeti alınmayan {hadis}
+مُعْجَم|ad|sözlük ; noktalı (harf) {eski}
+مُعْجَمَة|sıfat|noktalı (harf)|ع.ج.م
+مُهْمَلَة|sıfat|noktasız (harf)|ه.م.ل
+مَحْذُوف|sıfat|düşürülmüş, hazfedilmiş {nahiv}|ح.ذ.ف
+تَقْوَى|ad|takva, Allah'tan sakınma
+مُتَّقِي|ad|takva sahibi, sakınan
+بِرّ|ad|iyilik, erdem
+بِدْعَة|ad|bidat, dinde sonradan çıkan şey
+حِكْمَة|ad|hikmet ; bilgelik ; amaç
+فِتْنَة|ad|sınama ; fitne, karışıklık ; azap {eski}
+وَحْي|ad|vahiy
+رِبْح|ad|kâr, kazanç
+خِيار|ad|seçme hakkı {fıkıh} ; en iyiler ; salatalık {bugün}
+حاضِنَة|ad|çocuğa bakan kadın ; dadı ; kuluçka makinesi {bugün}
+رابِض|ad|çömelmiş, yatıp bekleyen|ر.ب.ض
+مُعاناة|ad|sıkıntı çekme ; uğraşma
+غَزْوَة|ad|gazve, savaş seferi
+مَقْطَع|ad|bölüm, parça ; kesim yeri
+سَيّارَة|ad|kervan, yolcu kafilesi {eski} ; otomobil {bugün}
+هاتِف|ad|görünmeden seslenen {eski} ; telefon {bugün}
+قِطار|ad|deve katarı {eski} ; tren {bugün}
+جامِعَة|ad|toplayan, bir araya getiren {eski} ; üniversite {bugün}
+جَرِيدَة|ad|yapraksız hurma dalı {eski} ; gazete {bugün}
+ثَوْرَة|ad|coşma, kabarma {eski} ; devrim {bugün}
+طائِرَة|ad|uçan {eski} ; uçak {bugün}
+طابِع|ad|mühür basan {eski} ; pul {bugün} ; nitelik
+بَرِيد|ad|ulak ; yaklaşık 20 km'lik konak {eski} ; posta {bugün}
+دَوْلَة|ad|elden ele dolaşma, üstünlük sırası {eski} ; devlet
+حُكُومَة|ad|hakemlik, yargı {eski} ; hükümet {bugün}
+مُدِير|ad|çeviren, döndüren {eski} ; müdür {bugün}
+كَهْرَباء|ad|kehribar {eski} ; elektrik {bugün}
+مُحامِي|ad|savunan {eski} ; avukat {bugün}
+رَصِيف|ad|sağlam döşeli {eski} ; kaldırım {bugün}
+اِسْتِعْمار|ad|imar etme {eski} ; sömürgecilik {bugün}
+حَضارَة|ad|şehirde oturma {eski} ; uygarlık {bugün}
+ثَقافَة|ad|keskin zekâ, ustalık {eski} ; kültür {bugün}
+مَكْتَب|ad|çocukların okuma yazma öğrendiği yer {eski} ; ofis, büro {bugün}
+عَمِيد|ad|kavmin başı {eski} ; dekan ; tuğgeneral {bugün}
+لَمّا|bağlaç|-ınca, -dığı zaman ; henüz … -medi {nahiv}
+أَكْثَر|ad|daha çok, en çok ; çoğu
+مِثْلَما|bağlaç|-dığı gibi
+كَتَب|fiil|yazmak ; farz kılmak ; takdir etmek
+# --- ikinci tur: otomatik çevirisi yanlış ya da eksik çıkan sık kelimeler ---
+أَحَدّ|ad|daha keskin ; en keskin
+أَحْمَد|ad|Ahmed ; övgüye daha layık
+سَعِيد|sıfat|mutlu ; Saîd {kişi adı}
+أَحْيَى|fiil|diriltmek, canlandırmak ; ihya etmek (geceyi ibadetle geçirmek)
+عَامِر|sıfat|bayındır, dolu ; Âmir {kişi adı}
+آلَ|fiil|dönmek, varmak ; sonuçlanmak
+بَنِي|ad|oğulları (kabile adında)
+بَنُون|ad|oğullar
+صَالِح|sıfat|iyi, dürüst, salih ; uygun, elverişli ; Sâlih {kişi adı}
+هَمْزَة|ad|hemze harfi
+شَافِعِيّ|ad|Şâfiî (İmam Şâfiî ya da mezhebinden olan)
+حَنَفِيّ|ad|Hanefî
+حَنْبَلِيّ|ad|Hanbelî
+مَالِكِيّ|ad|Mâlikî
+مالِك|ad|sahip ; Mâlik (İmam Mâlik)
+حارِث|ad|çiftçi ; Hâris {kişi adı}
+سَلِيم|ad|sağlam, sağlıklı ; Süleym (özel ad: سُلَيْم)
+أُخْرَى|sıfat|başka, diğer (dişil)
+أَلَّا|bağlaç|-memesi, -mesin diye
+أَلا|edat|dikkat edin, iyi bilin ki ; -mez mi?
+عِبَاد|ad|kullar
+هٰكَذَا|zarf|böyle, bu şekilde
+هُرَيْرَة|ad|kedi yavrusu ; (أبو هريرة) Ebû Hüreyre
+عائِش|ad|yaşayan ; (عائشة) Hz. Âişe
+قَاسِم|ad|bölen, paylaştıran ; Kâsım {kişi adı}
+زُهَرِيّ|sıfat|Zührî (hadis âlimi)
+عَاصِم|ad|koruyan ; Âsım (kıraat imamı)
+بُخارِيّ|sıfat|Buhârî (hadis âlimi) ; Buharalı
+مُعاوِيَة|ad|Muâviye {kişi adı}
+نَشْر|ad|yayma ; yayın ; diriltme
+شِبْه|ad|benzer ; -msı, yarı (شبه جزيرة: yarımada)
+شَبَه|ad|benzerlik
+رَئِيس|ad|başkan, reis
+قَيْس|ad|Kays {kişi adı} ; ölçme
+مُقَام|sıfat|ikamet edilen yer ; ikame edilmiş
+كَعْب|ad|topuk, ayak bileği kemiği ; Kâ'b {kişi adı}
+شُعْبَة|ad|dal, bölüm ; Şu'be (hadis ravisi)
+أَحْسَن|ad|daha güzel, en güzel
+مُصَنَّف|sıfat|telif eser ; konularına göre düzenlenmiş hadis kitabı {hadis}
+مُصَنِّف|ad|eserin yazarı, müellif
+مَطْلَب|ad|istek, talep ; alt konu başlığı
+نُصْب|ad|dikili taş, put ; göz önü (نصب عينيه)
+شامِل|sıfat|kapsamlı, içine alan
+رَاء|ad|ra harfi
+نُون|ad|nun harfi ; balık {eski}
+أَلِف|ad|elif harfi
+مِيم|ad|mim harfi
+لام|ad|lam harfi
+تاء|ad|te harfi
+ياء|ad|ye harfi
+واو|ad|vav harfi
+هاء|ad|he harfi
+أَثْبَت|fiil|kanıtlamak ; var kabul etmek ; sabitlemek, kaydetmek
+شارِح|ad|şerh eden, açıklayan
+أَعْلَى|sıfat|daha yüksek, en yüksek, üst
+أَوْلَى|fiil|vermek, göstermek (ilgi)
+صَبّ|fiil|dökmek ; dökülmek
+عِلْمِيّ|sıfat|ilmî, bilimsel
+مَبْحَث|ad|inceleme konusu, bahis
+زَمَان|ad|zaman, devir
+حَالَة|ad|hâl, durum
+حَبِيب|sıfat|sevgili, dost ; Habîb {kişi adı}
+كَذِب|ad|yalan
+كِذْب|ad|yalan
+فَرْد|ad|tek ; birey ; teki (çiftin)
+سَاكِن|sıfat|durgun ; oturan ; sükûnlu, harekesiz {nahiv}
+صَغِير|ad|küçük ; çocuk
+مِئَة|ad|yüz (100)
+تَخْفِيف|ad|hafifletme ; şeddesiz okuma {nahiv}
+تَشْدِيد|ad|şeddeli okuma {nahiv} ; sıkı tutma
+حَسَب|ad|soy sop itibarı ; -e göre (بحسب)
+عُمُوم|ad|genellik, kapsayıcılık
+تَعْلِيق|ad|asma ; şarta bağlama {fıkıh} ; dipnot, yorum
+قَائِم|ad|ayakta duran ; mevcut, süren
+وُقُوع|ad|meydana gelme ; düşme
+مُوَافِق|sıfat|uygun ; aynı görüşte olan
+تَقْدِيم|ad|öne alma ; sunma
+حَنِيف|ad|hanif, hakka yönelen ; (أبو حنيفة) Ebû Hanîfe
+مَقْصُود|ad|amaç, kastedilen
+مَدّ|ad|uzatma ; uzatarak okuma ; med (suyun kabarması)
+مُدّ|ad|müd, yaklaşık 0,7 litrelik ölçek {eski}
+مُعَيَّن|sıfat|belirli
+حَاجّ|ad|hacı
+اللّٰهُمَّ|ad|Allah'ım!
+فَقَط|zarf|sadece, yalnız
+لٰكِنَّ|bağlaç|ama, fakat
+لٰكِن|bağlaç|ama, fakat
+مُحَرَّم|sıfat|yasaklanmış, haram ; muharrem ayı
+هُما|zamir|ikisi, o ikisi
+حَلّ|fiil|çözmek ; helal olmak ; inmek, konaklamak
+حَلّ|ad|çözme, çözüm
+وَاقِع|ad|gerçek ; meydana gelen
+كَبُر|fiil|büyümek ; ağır gelmek
+شَهَادَة|ad|tanıklık ; şehitlik ; kelime-i şehadet ; diploma {bugün}
+قِصَّة|ad|kıssa, hikâye
+شَعَر|fiil|hissetmek, farkına varmak
+شِعْر|ad|şiir
+شَعْر|ad|saç, kıl
+إِشَارَة|ad|işaret ; ima
+بَصَرِيّ|sıfat|görme ile ilgili ; (بصري) Basralı
+بِصْرِيّ|sıfat|Basralı
+كُوفِيّ|sıfat|Kûfeli
+فِطْر|ad|orucu açma, oruç bitimi
+فُطْر|ad|mantar ; (فطر) orucu açma
+عَمّ|ad|amca
+نَصْر|ad|yardım ; zafer
+حَاكِم|ad|hâkim, yönetici ; Hâkim (hadis âlimi)
+سُؤَال|ad|soru ; isteme
+فَضَّل|fiil|üstün tutmak
+بُدّ|ad|kaçış, çare (لا بد: mutlaka)
+بَرّ|ad|kara ; iyi, erdemli
+أَقَرّ|fiil|ikrar etmek, kabul etmek ; onaylamak
+تَوْحِيد|ad|Allah'ın birliği, tevhid ; birleştirme
+قَرِينَة|ad|ipucu, karine ; eş {eski}
+جَرَى|fiil|akmak ; koşmak ; geçerli olmak, cereyan etmek
+شَرَع|fiil|başlamak (شرع في) ; din olarak koymak
+قَتَادَة|ad|Katâde (tefsir ve hadis âlimi)
+خُرُوج|ad|çıkma ; başkaldırma
+غَرَض|ad|amaç ; hedef
+أَعْمَش|ad|gözü zayıf ; A'meş (hadis ravisi)
+عَامِل|ad|irabı belirleyen öge, âmil {nahiv} ; çalışan, işçi ; vali, zekât memuru {eski}
+وَهَب|fiil|bağışlamak, vermek
+قُدْرَة|ad|güç, kudret
+يُمْن|ad|uğur, bereket
+حَرَم|fiil|mahrum etmek
+حَرُم|fiil|haram olmak
+حَرَّم|fiil|haram kılmak
+تَحْرِيم|ad|haram kılma ; namaza giriş tekbiri (تكبيرة التحريم) {fıkıh}
+كَفَى|fiil|yetmek ; korumak, zararını savmak
+مُطْلَق|sıfat|mutlak, kayıtsız ; salıverilmiş
+مُقَيَّد|sıfat|kayıtlı, sınırlı {fıkıh} ; bağlı
+أَمَل|ad|umut
+اِسْتِعْمَال|ad|kullanma, kullanım
+عَلا|fiil|yükselmek ; üstün gelmek
+طَالَب|fiil|talep etmek, istemek
+جَامِع|ad|toplayan ; cami ; kapsamlı hadis kitabı {hadis} ; ortak illet {fıkıh}
+طَاعَة|ad|itaat ; ibadet, Allah'a uyma
+فَرَض|fiil|farz kılmak ; belirlemek ; varsaymak
+مُجَاهِد|ad|cihad eden ; Mücâhid (tefsir âlimi)
+اِخْتَار|fiil|seçmek ; tercih etmek
+عَظَّم|fiil|yüceltmek, saygı göstermek
+زَائِد|ad|fazla, ek ; zait (harf) {nahiv}
+آمَن|fiil|inanmak, iman etmek
+قَرِيب|sıfat|yakın ; akraba
+نِعْمَة|ad|nimet
+حَمْد|ad|övgü, hamd
+حَمِد|fiil|övmek, hamdetmek
+كَرِه|fiil|hoşlanmamak ; mekruh görmek {fıkıh}
+رِضَى|ad|hoşnutluk, rıza
+حُرّ|ad|özgür, hür
+عَدْل|ad|adalet ; adil, güvenilir kimse {hadis}
+أَرْسَل|fiil|göndermek ; sahabeyi atlayarak rivayet etmek {hadis}
+مُتَكَلِّم|ad|konuşan ; birinci şahıs {nahiv} ; kelam âlimi
+اِسْتِعَارَة|ad|istiare, eğretileme ; ödünç alma
+اِسْتِدْلَال|ad|delil getirme, çıkarım
+مَوْضُوع|ad|konu ; uydurma (hadis) {hadis} ; konulmuş
+قَاعِدَة|ad|kural, kaide ; temel
+مُجَرَّد|sıfat|soyutlanmış, sade ; sırf, yalnızca ; ek almamış (fiil) {nahiv}
+طَرِيقَة|ad|yol, yöntem ; tarikat
+وَلِيد|ad|yeni doğan ; Velîd {kişi adı}
+إِذْن|ad|izin
+إِذَن|zarf|öyleyse, o hâlde
+وَهْم|ad|vehim, kuruntu ; yanılma
+شَرِيك|ad|ortak
+كُفْر|ad|inkâr, küfür ; nankörlük
+اِتَّفَق|fiil|anlaşmak, birleşmek (görüşte) ; rastlamak
+أَلْقَى|fiil|atmak ; bırakmak, sunmak
+تَخْصِيص|ad|özel kılma ; genel hükmü daraltma {fıkıh}
+عَطَاء|ad|verme, bağış ; Atâ {kişi adı}
+مُرْسَل|ad|gönderilen, peygamber ; sahabesi anılmayan rivayet {hadis}
+مُرْسِل|ad|gönderen
+شَرْع|ad|şeriat, dinî hüküm
+شَرْعِيّ|sıfat|dine uygun, şer'î ; dinî
+أُسْلُوب|ad|üslup ; yöntem
+وَضَع|fiil|koymak ; doğurmak ; (hadis) uydurmak {hadis} ; (kelimeye) anlam vermek
+خَلَا|fiil|boş olmak ; geçip gitmek ; baş başa kalmak ; -den başka (ما خلا)
+مُهْمَل|sıfat|ihmal edilmiş ; kullanılmayan ; noktasız (harf)
+وَزْن|ad|ağırlık, tartı ; kelime kalıbı, vezin {nahiv} ; aruz ölçüsü
+بَحْر|ad|deniz ; büyük nehir ; aruz bahri
+اِخْتِيَار|ad|seçme, tercih ; irade
+اِسْتَدَلّ|fiil|delil getirmek ; çıkarım yapmak
+عَدّ|fiil|saymak ; … kabul etmek
+لَازِم|sıfat|gerekli ; ayrılmaz ; geçişsiz (fiil) {nahiv}
+مُتَعَدِّي|sıfat|geçişli (fiil) {nahiv} ; haddi aşan
+إِرَادَة|ad|irade, isteme
+أَوْحَى|fiil|vahyetmek ; ilham etmek
+وَقَف|fiil|durmak ; vakfetmek ; öğrenmek, vâkıf olmak (وقف على)
+مُعَمَّر|sıfat|uzun ömürlü ; Ma'mer (özel ad: مَعْمَر)
+مَوْجُود|sıfat|var olan, bulunan
+عُمْدَة|ad|dayanak, temel ; muhtar {bugün}
+كَامِل|sıfat|tam, eksiksiz
+خُمْس|ad|beşte bir
+مُخَالَفَة|ad|aykırılık, karşı çıkma
+ثَعْلَب|ad|tilki ; Sa'leb (dil âlimi)
+عَادَة|ad|âdet, alışkanlık ; genellikle (عادةً) ; âdet dönemi {fıkıh}
+قُبُول|ad|kabul
+قَبُول|ad|kabul
+جَانِب|ad|yan, taraf
+اِدَّعَى|fiil|iddia etmek ; dava etmek
+دَعْوَى|ad|dava ; iddia
+دَعْوَة|ad|çağrı, davet ; dua
+نِسَائِيّ|sıfat|kadınlarla ilgili ; (نسائي) Nesâî (hadis âlimi)
+تِرْمِذِيّ|sıfat|Tirmizî (hadis âlimi)
+تَرْقِيم|ad|numaralama ; noktalama
+حَكَم|fiil|hüküm vermek ; yönetmek
+حَكَم|ad|hakem
+تَمَام|ad|tamlık, bütünlük
+نَظِير|ad|benzer, denk
+نَفَى|fiil|reddetmek, olumsuzlamak ; sürgün etmek
+بَعِيد|sıfat|uzak
+ثَوْرِيّ|sıfat|Sevrî (Süfyân es-Sevrî) ; devrimci {bugün}
+عُرْف|ad|örf ; yele ; ibik
+عُرْوَة|ad|kulp, tutamak ; Urve {kişi adı}
+مُفْرَد|sıfat|tekil {nahiv} ; tek kelime
+اِجْتَمَع|fiil|toplanmak, bir araya gelmek
+عَقَد|fiil|düğümlemek ; akit yapmak ; (kalpten) karar vermek
+عَقْد|ad|akit, sözleşme {fıkıh} ; bağlama ; on yıl {bugün}
+حَفِظ|fiil|korumak ; ezberlemek
+سَهَّل|fiil|kolaylaştırmak ; hemzeyi yumuşatmak {nahiv}
+شَدّ|fiil|bağlamak, sıkmak ; güçlendirmek ; yola çıkmak (شد الرحال)
+أَمَّن|fiil|güven vermek ; âmin demek
+صَفّ|ad|saf, sıra ; sınıf {bugün}
+قَارِئ|ad|okuyan ; kıraat âlimi, kâri
+سَاعَة|ad|saat ; an ; kıyamet (الساعة)
+مَوْلَى|ad|efendi, sahip ; azatlı köle ; dost, yardımcı
+مَضَى|fiil|geçmek, gitmek ; geçerli olmak
+تَبَيَّن|fiil|ortaya çıkmak, anlaşılmak ; araştırmak
+نَجَس|ad|pis, necis {fıkıh}
+نَجِس|sıfat|pis, necis {fıkıh}
+ضَرُورَة|ad|zorunluluk, zaruret
+مُحَقِّق|ad|eseri yayına hazırlayan ; araştırıp kanıtlayan âlim
+اِعْتَبَر|fiil|saymak, dikkate almak ; ibret almak
+اِتِّبَاع|ad|uyma, izleme
+خَصّ|fiil|özel kılmak ; ayırmak
+شَدِيد|sıfat|şiddetli, güçlü ; katı
+خَارِج|ad|dışarı, dış ; çıkan
+بَأْس|ad|sakınca (لا بأس) ; savaş, güç ; azap
+إِطْلَاق|ad|kayıtsız bırakma, genelleme ; salıverme
+اِسْتَطَاع|fiil|gücü yetmek, yapabilmek
+ساجِد|ad|secde eden
+مُقْتَضَى|ad|gereği, gerektirdiği şey
+مَنْهَج|ad|yöntem, yol
+مَنْسُوب|sıfat|nispet edilen, -e ait gösterilen
+تَفْصِيل|ad|ayrıntı ; ayrıntılı açıklama
+قَطَع|fiil|kesmek ; kesin söylemek (قطع بـ) ; aşmak (yol)
+مُحْدَث|sıfat|sonradan ortaya çıkan ; yeni
+مُحَدِّث|ad|hadis âlimi {hadis}
+طَائِفَة|ad|topluluk, grup
+ثَمَن|ad|satış bedeli, fiyat
+ثُمُن|ad|sekizde bir
+جَائِز|sıfat|caiz, izin verilen ; mümkün
+حَكِيم|sıfat|hikmet sahibi, bilge ; hekim {eski}
+سَكَّن|fiil|sakinleştirmek ; harfi harekesiz okumak {nahiv}
+مَعْنِيّ|sıfat|kastedilen, ilgili
+عَدِيّ|sıfat|Adî {kişi adı}
+تَرْجَمَة|ad|çeviri ; hayat hikâyesi ; bab başlığı {hadis}
+صَلُح|fiil|uygun olmak ; düzelmek, iyi olmak
+مُصْحَف|ad|mushaf, Kur'an nüshası
+أَجَاز|fiil|izin vermek, caiz görmek ; rivayet izni vermek {hadis}
+اِتِّفَاق|ad|görüş birliği ; anlaşma ; rastlantı
+غَفَر|fiil|bağışlamak
+أَبَى|fiil|kabul etmemek, reddetmek
+مُنْكَر|ad|kötü, çirkin iş ; münker (hadis) {hadis}
+مُنْكِر|sıfat|inkâr eden
+جارِي|ad|akan ; süregelen
+جَارِيَة|ad|genç kız ; cariye ; akan ; gemi {eski}
+اِشْتَرَى|fiil|satın almak
+جَزَاء|ad|karşılık ; ceza ; şartın cevabı {nahiv}
+مَصْلَحَة|ad|yarar, maslahat {fıkıh}
+أَصْبَح|fiil|olmak, haline gelmek ; sabahlamak
+اِتَّخَذ|fiil|edinmek, almak
+مُتَعَلِّق|ad|ilgili ; bağlı olduğu öge {nahiv}
+هَمْز|ad|hemzeli okuma {nahiv} ; dürtme
+سِنّ|ad|diş ; yaş
+مُخْتَصَر|sıfat|kısaltılmış, özet
+نَسَب|fiil|nispet etmek, dayandırmak
+نَسَب|ad|soy, nesep
+صَرْف|ad|sarf, kelime bilgisi {nahiv} ; çevirme ; para bozma {fıkıh}
+وَصْل|ad|birleştirme, bağlama ; geçiş (vakfın zıddı)
+مَعْصِيَة|ad|günah, isyan
+مَكْتَبَة|ad|kütüphane ; kitabevi {bugün}
+فَسَاد|ad|bozulma ; fesat ; geçersizlik {fıkıh}
+رِيح|ad|rüzgâr ; koku
+مُتَوَفَّى|sıfat|vefat etmiş ; (المتوفى سنة) ölüm yılı
+نَوَى|fiil|niyet etmek
+مَفْهُوم|ad|kavram ; sözden dolaylı çıkan anlam {fıkıh}
+شَرِيف|sıfat|şerefli ; Peygamber soyundan
+مَنْزِل|ad|ev, konak ; menzil
+جِنّ|ad|cinler
+أُذُن|ad|kulak
+آن|ad|an ; (الآن) şimdi
+صَائِم|ad|oruçlu
+أُخْت|ad|kız kardeş ; benzeri, eşi (أخوات كان)
+مُدَّة|ad|süre
+مُقَدِّمَة|ad|giriş, önsöz ; öncül ; öncü birlik
+مَسْح|ad|silme ; meshetme {fıkıh}
+صَرِيح|sıfat|açık, net
+مَجْلِس|ad|meclis, oturum
+كَـ|edat|gibi
+مُدَوَّن|sıfat|yazıya geçirilmiş ; (المدونة) Mâlikî fıkıh kitabı
+لَام|fiil|kınamak
+فَنّ|ad|ilim dalı ; tür ; sanat {bugün}
+مُخَالِف|ad|aykırı ; karşı görüşte olan
+مُتَقَدِّم|ad|önceki ; daha önce geçen ; ilk dönem âlimi
+مُتَأَخِّر|ad|sonraki ; sonraki dönem âlimi
+صَرَّح|fiil|açıkça belirtmek
+ثُبُوت|ad|kesinleşme, sabit olma
+ذِمَّة|ad|sorumluluk, zimmet {fıkıh} ; güvence, antlaşma
+طَاهِر|sıfat|temiz ; abdestli {fıkıh}
+حَقَّق|fiil|gerçekleştirmek ; doğruluğunu ortaya koymak ; hemzeyi tam okumak {nahiv}
+مَتَى|zarf|ne zaman? ; -dığı zaman
+أُولائِك|zamir|onlar, şunlar
+سُلْطَان|ad|güç, egemenlik ; sultan ; delil
+اِعْتِقَاد|ad|inanç
+عُقْب|ad|son, akıbet
+صِيغَة|ad|kip, kalıp {nahiv} ; ifade biçimi
+قَرْن|ad|yüzyıl, çağ ; boynuz ; nesil
+صَبِيّ|ad|erkek çocuk
+غَلَب|fiil|yenmek, üstün gelmek ; yaygın olmak (غلب على)
+قَلّ|fiil|az olmak
+شِرْك|ad|Allah'a ortak koşma, şirk ; ortaklık
+شَرَك|ad|tuzak, ağ
+بَدْر|ad|dolunay ; Bedir
+مَسّ|fiil|dokunmak
+ضَرّ|fiil|zarar vermek
+أَنْعَام|ad|sığır, deve, koyun gibi hayvanlar
+اِسْتِفْهَام|ad|soru sorma, soru {nahiv}
+قَطّ|zarf|asla, hiç (geçmişte)
+خَطّ|ad|yazı, hat ; çizgi
+دِرْهَم|ad|dirhem (gümüş para ; yaklaşık 3 g)
+تَأْكِيد|ad|pekiştirme {nahiv} ; vurgulama
+مُخَاطَب|ad|kendisine hitap edilen, ikinci şahıs {nahiv}
+مُخَاطِب|ad|hitap eden
+شِدَّة|ad|şiddet, güçlük ; şedde {nahiv}
+مَفْتُوح|sıfat|açık ; üstün harekeli {nahiv}
+مَكْسُور|sıfat|kırık ; esreli {nahiv}
+مَضْمُوم|sıfat|eklenmiş ; ötreli {nahiv}
+اِسْتَحَقّ|fiil|hak etmek, layık olmak
+حَذَف|fiil|düşürmek, hazfetmek {nahiv}
+دَرَجَة|ad|derece, mertebe ; basamak
+أَشْبَه|fiil|benzemek
+أَشْبَه|ad|daha benzer ; daha uygun
+ظُهُور|ad|ortaya çıkma
+وَعَد|fiil|söz vermek, vadetmek
+أَعْقَب|fiil|ardından gelmek ; -e yol açmak
+قَاتَل|fiil|savaşmak
+ضَرَر|ad|zarar
+قَادِر|sıfat|gücü yeten ; kudretli
+تَسْمِيَة|ad|adlandırma ; besmele çekme {fıkıh}
+إِنْكَار|ad|inkâr ; karşı çıkma, kınama
+رُؤْيَة|ad|görme ; hilali görme {fıkıh}
+رُؤْيا|ad|rüya
+تَرْجِيح|ad|tercih, bir görüşü üstün tutma
+رَوْضَة|ad|bahçe ; Peygamber'in kabri ile minberi arası
+حَسَنَة|ad|iyilik, sevap
+سَيِّئَة|ad|kötülük, günah
+أَلْحَق|fiil|katmak, eklemek ; aynı hükme bağlamak {fıkıh}
+ضَالّ|ad|sapmış ; kayıp (hayvan)
+كَرَّم|fiil|onurlandırmak
+قَرَّر|fiil|ortaya koymak, açıklamak ; karar vermek
+ضَمِن|fiil|tazmin etmek {fıkıh} ; kefil olmak
+كَذَب|fiil|yalan söylemek
+أَضَاف|fiil|eklemek ; nispet etmek ; konuk etmek
+أَلَم|ad|acı
+ظُلْم|ad|haksızlık, zulüm
+مُغِيرَة|ad|Muğîre {kişi adı} ; baskıncı
+هُوَّة|ad|çukur, uçurum
+شَخْص|ad|kişi
+عَرَض|fiil|sunmak ; ortaya çıkmak ; hocaya okumak {hadis}
+عَطِيَّة|ad|bağış ; Atıyye {kişi adı}
+نَقْل|ad|nakil, aktarma ; taşıma
+نَقْص|ad|eksiklik
+تَقْلِيد|ad|taklit, delilsiz uyma {fıkıh}
+صِلَة|ad|bağ ; ilgi cümlesi {nahiv} ; akrabayı gözetme
+سُوء|ad|kötülük
+اِحْتِمَال|ad|ihtimal, olasılık
+أَبَد|ad|sonsuzluk ; asla (أبدًا)
+مُفَسِّر|ad|müfessir, tefsir âlimi
+مُثَنَّى|sıfat|ikil {nahiv}
+أَنْصارِيّ|sıfat|ensardan olan, Medineli Müslüman
+أَنْصار|ad|ensar, Medineli Müslümanlar ; yardımcılar
+قَيْد|ad|kayıt, sınırlayıcı şart ; bağ, köstek
+اِمْتَنَع|fiil|imkânsız olmak ; kaçınmak
+إِقْرَار|ad|ikrar, itiraf {fıkıh} ; onaylama
+ظَرْف|ad|zaman/yer zarfı {nahiv} ; kap ; zariflik
+خَمْر|ad|şarap, içki
+كِنَايَة|ad|kinaye, dolaylı anlatım ; zamir {nahiv}
+لَيْث|ad|aslan ; Leys {kişi adı}
+أَوْرَد|fiil|getirmek, zikretmek
+وَارِد|ad|gelen, rivayet edilen ; suya giden kimse
+طُول|ad|uzunluk ; boyunca
+طَوْل|ad|güç, varlık ; lütuf
+مَانِع|ad|engel
+أَهَمّ|sıfat|daha önemli, en önemli
+أَهَمّ|fiil|kaygılandırmak, ilgilendirmek
+كَم|zamir|kaç? ; nice
+كَمّ|ad|miktar
+أُمَيَّة|özel|Ümeyye
+تَرْتِيب|ad|sıralama, düzen ; sırayı gözetme {fıkıh}
+إِقَامَة|ad|yerine getirme ; kamet {fıkıh} ; ikamet
+رُكْن|ad|rükün, temel şart {fıkıh} ; köşe ; destek
+طَلَّق|fiil|boşamak
+فَرَّق|fiil|ayırmak ; dağıtmak
+مَائِدَة|ad|sofra ; Mâide suresi
+قُرْطُبِيّ|sıfat|Kurtubî (tefsir âlimi) ; Kurtubalı
+رِزْق|ad|rızık
+تَصَرُّف|ad|tasarruf, işlem yapma {fıkıh} ; davranış ; serbestçe değiştirerek (بتصرف)
+تَعْلِيل|ad|gerekçelendirme, illetini açıklama
+مُعَاذ|özel|Muâz
+مَعَاذ|ad|sığınak (معاذ الله: Allah korusun)
+نَجْم|ad|yıldız ; taksit {eski}
+مُجْتَهِد|ad|müçtehit {fıkıh} ; çalışkan
+لَدَى|edat|yanında, nezdinde
+رَمَى|fiil|atmak ; (zina ile) suçlamak {fıkıh} ; şeytan taşlamak {fıkıh}
+قِتَال|ad|savaşma
+إِظْهَار|ad|açığa çıkarma ; açık okuma (tecvid)
+رُجُوع|ad|dönme ; sözünden dönme
+كَاد|fiil|neredeyse … -mek ; tuzak kurmak
+شَيْبَة|ad|ak saç ; (ابن أبي شيبة) İbn Ebî Şeybe
+قَدِيم|sıfat|eski ; başlangıcı olmayan (kelam)
+هَدَى|fiil|doğru yolu göstermek
+هُدًى|ad|doğru yol, hidayet
+إِسْكَان|ad|sükûnlu okuma {nahiv} ; yerleştirme
+وَجَّه|fiil|yöneltmek ; açıklamak
+اِتَّقَى|fiil|sakınmak, Allah'tan korkmak
+ثَوَاب|ad|sevap, karşılık
+طَالِب|ad|öğrenci ; isteyen ; (أبو طالب) Ebû Tâlib
+شِهَاب|ad|alev, akan yıldız ; (ابن شهاب) Zührî
+حَاصِل|ad|sonuç, özet
+تَأْنِيث|ad|dişil yapma, dişillik {nahiv}
+تَذْكِير|ad|hatırlatma ; eril yapma, erillik {nahiv}
+كَراهَة|ad|mekruhluk {fıkıh} ; hoşlanmama
+أَحْسَن|fiil|iyi yapmak, iyilik etmek
+كَلَّا|edat|hayır, asla!
+تَوَلَّى|fiil|üstlenmek ; yüz çevirmek ; dost edinmek
+خَالِق|ad|yaratan
+غُلَام|ad|genç, oğlan ; köle, hizmetçi
+طَلْحَة|özel|Talha
+عارَض|fiil|çelişmek, karşı çıkmak
+فَات|fiil|geçip gitmek, kaçırılmak
+حُصُول|ad|meydana gelme ; elde etme
+كَشَف|fiil|açmak, ortaya çıkarmak
+نَاحِيَة|ad|yön, yan ; bölge
+حَادِث|ad|sonradan olan ; olay
+طَبَقَة|ad|tabaka, kuşak ; kat
+صَادِق|ad|doğru sözlü
+قَوِيّ|ad|güçlü
+إِعَادَة|ad|tekrarlama ; ibadeti yeniden yapma {fıkıh} ; geri verme
+اِحْتَجّ|fiil|delil getirmek
+تَنَاوَل|fiil|kapsamak ; almak, yemek
+ذَمّ|ad|kınama, yerme
+كَسْرَة|ad|esre {nahiv}
+كِسْرَة|ad|parça (ekmek) ; (كَسْرَة) esre {nahiv}
+فَتْحَة|ad|üstün {nahiv} ; açıklık
+ضَمَّة|ad|ötre {nahiv} ; kucaklama
+رَاجَع|fiil|başvurmak ; gözden geçirmek ; tekrar konuşmak ; (eşine) dönmek {fıkıh}
+عِتْق|ad|köle azat etme {fıkıh}
+أُجْرَة|ad|ücret, kira
+جِزْيَة|ad|cizye {fıkıh}
+بَطْن|ad|karın ; iç ; kabile kolu {eski}
+دَابَّة|ad|binek hayvanı ; canlı, hayvan
+بَطَل|fiil|geçersiz olmak, bozulmak
+تَأْخِير|ad|geciktirme ; sona alma {nahiv}
+اِعْتَمَد|fiil|dayanmak, güvenmek ; esas almak
+عَقِيدَة|ad|inanç, akide
+طُهْر|ad|temizlik ; iki âdet arası temizlik dönemi {fıkıh}
+هَيْئَة|ad|biçim, durum ; kurul {bugün}
+خَطِيب|ad|hutbe okuyan ; Hatîb (el-Bağdâdî)
+رَسْم|ad|yazım (Kur'an imlası) ; tanım ; çizim {bugün}
+شَمِل|fiil|kapsamak
+فَرَج|ad|ferahlık, kurtuluş
+فَرْج|ad|cinsel organ {fıkıh} ; aralık
+إِخْرَاج|ad|çıkarma ; hadisi kitabına alma {hadis}
+تَوْفِيق|ad|Allah'ın başarılı kılması ; uzlaştırma
+مُتَّصِل|sıfat|bitişik ; kesintisiz (sened) {hadis}
+مُنْفَصِل|sıfat|ayrı ; ayrı yazılan (zamir) {nahiv}
+حَاضِر|sıfat|hazır bulunan ; şimdiki ; şehirde oturan {eski}
+نَحْوِيّ|sıfat|nahivle ilgili ; nahiv âlimi
+مَوْصُوف|sıfat|nitelenen {nahiv}
+فَتَح|fiil|açmak ; fethetmek ; üstün okumak {nahiv}
+عَيَّن|fiil|belirlemek ; atamak
+نُبُوَّة|ad|peygamberlik
+جَرْح|ad|yaralama ; raviyi kusurlu bulma {hadis}
+جُرْح|ad|yara
+بِنْت|ad|kız ; kız çocuk
+مُنْذِر|sıfat|uyaran ; Münzir {kişi adı}
+إِحْسَان|ad|iyilik ; Allah'ı görür gibi kulluk
+تَأْلِيف|ad|eser yazma, telif ; birleştirme
+شُبْهَة|ad|şüphe ; şüpheli delil
+غَلَبَة|ad|üstün gelme, galibiyet
+غَلْبَة|ad|üstün gelme, galibiyet
+حَيِّز|ad|yer, kaplanan alan
+حَوْزَة|ad|sınırları içi, egemenlik alanı
+هِزَّة|ad|sarsıntı
+هَزَّة|ad|sarsıntı
+مَلْمَح|ad|yüz çizgisi ; belirti
+مَلَامِح|ad|yüz hatları ; belirgin özellikler
+جَنان|ad|kalp, gönül
+جِنان|ad|cennetler, bahçeler
+حِمَى|ad|korunan yer, koruluk ; yurt
+سُدَّة|ad|eşik, kapı önü ; makam, taht
+خَصْم|ad|hasım, davada karşı taraf
+جَدَل|fiil|örmek, bükmek ; sağlamlaştırmak
+عَتَب|fiil|sitem etmek, darılmak
+تَطاوَل|fiil|uzamak ; böbürlenmek, haddini aşmak ; yarışırcasına yükselmek
+ثَنايا|ad|kıvrımlar, iç (في ثنايا: içinde, arasında) ; ön dişler
+ثَنِيَّة|ad|ön diş ; dağ geçidi
+مُلَازَمَة|ad|bırakmama, sürekli yapma ; yanından ayrılmama
+مُلَازِم|ad|ayrılmayan, sürekli yanında olan ; teğmen {bugün}
+اِخْتِصَاص|ad|özgü olma, yalnız ona ait olma ; uzmanlık {bugün}
+سَدّ|ad|kapatma, engelleme ; set, baraj
+ذَرِيعَة|ad|(kötülüğe götüren) yol, vasıta {fıkıh} ; bahane
+اِمْرُؤ|ad|kişi, insan ; adam
+# --- üçüncü tur: yan yana ölçümde çıkanlar ---
+مُتَّفَق|sıfat|üzerinde anlaşılmış ; (متفق عليه) Buhârî ile Müslim'in ortak naklettiği {hadis}
+الفُرْس|ad|Farslar, Persler
+فُرْس|ad|Farslar, Persler
+بُرْدَة|ad|hırka, bürde
+حُمْر|ad|kırmızılar, kızıllar
+أَحَقّ|ad|daha layık, daha çok hak eden
+فَرِيضَة|ad|farz {fıkıh} ; mirasta belirli pay {fıkıh}
+أَثْناء|ad|sırasında, esnasında
+دُفْعَة|ad|bir defada (دفعة واحدة) ; parti, grup
+طَائِف|ad|tavaf eden, dolaşan ; (الطائف) Tâif şehri
+خَطّابِيّ|sıfat|Hattâbî (hadis âlimi)
+مُسْلِم|ad|Müslüman ; Müslim (hadis âlimi)
+غَيْن|ad|gayn harfi
+عَلام|zarf|ne diye? neye dayanarak?
+أَغْنَى|fiil|zengin etmek ; yetmek, ihtiyaç bırakmamak
+عُبُودِيَّة|ad|kulluk ; kölelik
+مُسارَعَة|ad|koşuşma, bir işte acele etme
+أَفْشَى|fiil|yaymak ; açığa vurmak (sırrı)
+حاصَر|fiil|kuşatmak
+تَعَصَّب|fiil|(başa) sargı bağlamak ; taraf tutmak
+عَصَب|fiil|sarmak, bağlamak
+رُقْعَة|ad|yama ; bez ya da deri parçası ; (ذات الرقاع) Zâtürrikâ gazvesi
+خِرْقَة|ad|bez parçası, çaput
+لَفّ|fiil|sarmak, dolamak
+نَصَح|fiil|öğüt vermek ; içtenlikle davranmak
+أَشْرَك|fiil|Allah'a ortak koşmak ; ortak etmek
+مَظْهَر|ad|görünüş ; belirti
+وُدّ|ad|sevgi
+ظَهَر|fiil|ortaya çıkmak, görünmek ; üstün gelmek
+بلال|özel|Bilâl
+تَبُوك|özel|Tebük
+عَبَد|fiil|kulluk etmek, ibadet etmek
+كَذٰلِك|zarf|böyle, aynı şekilde ; ayrıca, … da
+وَرَد|fiil|gelmek, geçmek (metinde, rivayette) ; suya varmak
+وِرْد|ad|düzenli okunan dua, vird
+مَدَنِيّ|sıfat|Medineli ; Medine'de inmiş (sure) ; sivil {bugün}
+مَكِّيّ|sıfat|Mekkeli ; Mekke'de inmiş (sure)
+هُود|özel|Hûd
+نُزُول|ad|inme ; konaklama
+أَخْصَر|ad|daha kısa, daha özlü
+آذَى|fiil|eziyet etmek, incitmek
+عال|fiil|geçindirmek, bakmak ; yoksul düşmek
+مُؤَلَّف|ad|telif eser
+قارِي|ad|okuyan, kıraat âlimi, kâri
+عَلِيم|sıfat|çok iyi bilen
+بايَع|fiil|biat etmek ; alışveriş yapmak
+مُنَاسَبَة|ad|uygunluk, ilişki ; vesile {bugün}
+مَنْسَك|ad|hac ibadeti ; ibadet yeri
+مَسْعُود|özel|Mes'ûd
+مَنْهَل|ad|su kaynağı ; kaynak
+إِخْلاص|ad|ihlas, içtenlik
+خاف|fiil|korkmak
+ضَجَر|ad|bıkkınlık, sıkıntı
+اِفْتَرَق|fiil|ayrılmak, bölünmek
+أَبْدَل|fiil|değiştirmek, yerine başkasını koymak
+مَنْهِيّ|sıfat|yasaklanmış
+صِدْق|ad|doğruluk
+مَقْدِسِيّ|sıfat|Makdisî ; Kudüslü
+ذَهَبِيّ|sıfat|altın, altından ; Zehebî (hadis ve tarih âlimi)
+هَيْكَل|ad|yapı, iskelet ; tapınak ; Heykel {kişi adı}
+نَافِع|ad|faydalı ; Nâfi' {kişi adı}
+نَافِع|sıfat|faydalı ; Nâfi' {kişi adı}

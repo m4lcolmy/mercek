@@ -160,26 +160,31 @@ class Okuyucu:
         return sonuc
 
     def oku_secim(self, gri: np.ndarray, kutu) -> str:
-        """Seçimdeki metin. Geniş çevre çoğu zaman en iyisidir; okuyucu emin değilse daralıp yeniden bakar."""
-        en_iyi = ("", 0.0)
+        return self.oku_cevreli(gri, kutu)[0]
+
+    def oku_cevreli(self, gri: np.ndarray, kutu) -> tuple[str, str]:
+        """Seçimdeki metin ve aynı satırda çevresiyle birlikte okunan hâli. Geniş çevre çoğu zaman en iyisidir; okuyucu emin değilse daralıp yeniden bakar."""
+        en_iyi = ("", 0.0, "")
         for cevre in (CEVRE_EN, 2, 0):
-            metinler, guvenler = [], []
+            metinler, guvenler, cevreler = [], [], []
             for satir, sol, sag in self.sec(gri, kutu, cevre):
                 kesit, kx = satir_kes(buyut(satir))
-                metin, guven = self.secileni_oku(kesit, sol * 2 - kx, sag * 2 - kx)
+                metin, guven, cevresi = self.secileni_oku(kesit, sol * 2 - kx, sag * 2 - kx)
                 if metin:
                     metinler.append(metin)
+                    cevreler.append(cevresi)
                     guvenler.append((guven, len(metin)))
             if metinler:
                 guven = sum(g * n for g, n in guvenler) / sum(n for _, n in guvenler)
                 if guven > en_iyi[1] + 0.02:
-                    en_iyi = ("\n".join(metinler), guven)
+                    en_iyi = ("\n".join(metinler), guven, "\n".join(cevreler))
             if en_iyi[1] >= EMIN:
                 break
         if not en_iyi[0]:  # satır bulunamadı: yalnız seçilen kareye bak
             bolge, (x0, y0, x1, y1) = sayfa(gri, kutu, 0, 0)
-            return "\n".join(s.metin for s in self.oku(bolge[y0:y1, x0:x1]))
-        return en_iyi[0]
+            m = "\n".join(s.metin for s in self.oku(bolge[y0:y1, x0:x1]))
+            return m, m
+        return en_iyi[0], en_iyi[2]
 
     def olasilik(self, kesit: np.ndarray) -> tuple[np.ndarray, float]:
         """CTC günlük olasılıkları ve bir çerçevenin kesitteki piksel genişliği.
@@ -196,15 +201,17 @@ class Okuyucu:
         lp, n = self.ocr.session.run(None, {"image": X, "widths": np.full(3, en, np.int64)})
         return np.logaddexp.reduce(lp[:, : n[0]].astype(np.float32), axis=0) - np.log(3), 4 * kesit.shape[1] / en
 
-    def secileni_oku(self, kesit, sol, sag) -> tuple[str, float]:
-        """Seçilen kelimeler ve okuyucunun ortalama güveni (0..1)."""
+    def secileni_oku(self, kesit, sol, sag) -> tuple[str, float, str]:
+        """Seçilen kelimeler, okuyucunun ortalama güveni (0..1) ve satırın okunan bölümü."""
         lp, cerceve = self.olasilik(kesit)
         sol, sag = sol / cerceve, sag / cerceve
         a, b = max(0, int(sol) - 60), int(sag) + 60  # seçimin iki yanından birkaç kelime bağlam yeter
         ks, yer = self.cozucu.coz(lp[a:b])
         ic = lp[max(0, int(sol)) : max(1, int(sag) + 1)]
         guven = float(np.exp(ic.max(-1)).mean()) if len(ic) else 0.0
-        return kirp(self.ocr.alphabet, ks, yer, sol - a, sag - a), guven
+        # Kesilen uçlarda yarım kelime kalabilir; sayfa kenarına dayanmayan uçtan bir kelime payı atılır
+        cevre = kirp(self.ocr.alphabet, ks, yer, 12 if a else -1, (b - a - 12) if b < len(lp) else len(lp) + 1)
+        return kirp(self.ocr.alphabet, ks, yer, sol - a, sag - a), guven, cevre
 
 
 def satir_kes(gri: np.ndarray) -> tuple[np.ndarray, int]:

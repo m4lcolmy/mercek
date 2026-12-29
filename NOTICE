@@ -8,3 +8,13 @@ türetilmiştir (https://github.com/iw4p/ketab-ocr, Apache License 2.0).
 - scripts/waraqa_reader.py: Waraqa'nın train/reader.py dosyası, başına kaynak satırı eklendi.
 - mercek.onnx (sürüm dosyası): Waraqa v1 okuyucusunun sentetik satırlarla ek eğitilmiş hâli.
 - lines.onnx (Waraqa'dan indirilir): PaddleOCR PP-OCRv5 satır bulucusu, Apache License 2.0.
+
+Kelime kartının verisi uygulama kodundan ayrı lisanslıdır; ikisi de ayrı sürüm dosyasıdır:
+
+- kok.db: CAMeL Lab'in calima-msa-r13 biçimbilim veritabanından dönüştürüldü (New York University Abu Dhabi,
+  https://github.com/CAMeL-Lab/camel_tools), GNU GPL v2. Dönüştüren betik: scripts/kok_kur.py.
+  mercek/kok.py içindeki birleştirme kuralları CAMeL Tools'tan uyarlandı (MIT).
+- sozluk.db: İngilizce Vikisözlük'ün Arapça maddelerinden (kaikki.org dökümü) Türkçeye çevrildi
+  (sık maddeler elle, gerisi Hy-MT3 modeliyle otomatik), Türkçe Vikisözlük'ün
+  köken bilgisi ve elle yazılmış maddelerle birleştirildi, CC BY-SA 4.0. Köklerin bir kısmı Quranic Arabic
+  Corpus'tan (https://corpus.quran.com) alındı.

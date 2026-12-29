@@ -26,14 +26,20 @@ cd mercek
 2. Yazıyı kare içine al.
 3. Çeviriyi oku. **Esc** pencereyi kapatır, **Ctrl+C** çeviriyi kopyalar.
 
-Pencerenin altındaki "Arapça metin" okunan yazıyı gösterir.
+Ne kadar seçtiğine göre farklı sonuç gelir:
+
+- **Tek kelime:** sözlük kartı. Cümleye uyan anlam üstte, altında kökü, ekleri, çoğulu ya da çekimi ve Türkçedeki akrabaları.
+- **2-5 kelime:** kalıpsa kalıbın anlamı, değilse çevirisi ve kelimelerin tek tek anlamı.
+- **Daha uzunu:** çeviri. Nahiv, fıkıh ve hadis terimleri yerleşik Türkçesiyle verilir.
+
+Pencerenin altındaki "Arapça metin" okunan yazıyı gösterir; içindeki bir kelimeye tıklarsan kartı açılır.
 Ayarlar ve geçmiş, uygulama menüsündeki Mercek'tedir.
 
 ## Bilmen gerekenler
 
 - Çeviriyi küçük bir yapay zekâ modeli yapar, **yanılabilir**. Dinî hüküm için aslına bak.
 - El yazısı okumaz.
-- Tek kelimelerde çeviri zayıftır. Kelime anlamı ve kök gösterimi üzerinde çalışılıyor.
+- Sözlükteki sık kelimeler elle denetlendi, seyrek olanların Türkçesi otomatik çevrildi.
 
 ## Kaldırma
 
@@ -47,6 +53,7 @@ Ayarları ve geçmişi de silmek için `./kaldir.sh --hepsi`.
 
 - Okuma: [Waraqa](https://github.com/ieasybooks/waraqa) (Apache-2.0). Mercek'in okuma modeli bunun ek eğitilmiş hâlidir.
 - Çeviri: [Hy-MT3 1.8B](https://huggingface.co/tencent/Hy-MT3-1.8B-GGUF) (Apache-2.0)
+- Sözlük: [Wiktionary](https://en.wiktionary.org) (CC BY-SA 4.0), [CAMeL Tools](https://github.com/CAMeL-Lab/camel_tools) biçimbilim verisi (GPL v2)
 - Çalıştırma: [llama.cpp](https://github.com/ggml-org/llama.cpp) (MIT)
 
 Lisans: [Apache-2.0](LICENSE). Ayrıntı: [NOTICE](NOTICE).

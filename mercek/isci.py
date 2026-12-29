@@ -10,16 +10,16 @@ import threading
 import time
 import traceback
 
-from . import ceviri
+from . import ceviri, sozluk
 from .ayar import Ayarlar, Gecmis
 
 
 class Isci:
     def __init__(self, ayar: Ayarlar, gecmis: Gecmis, bildir):
-        """bildir(no, tür, veri): türler 'arapca', 'parca' (sıra, metin), 'bitti', 'hata'."""
+        """bildir(no, tür, veri): türler 'arapca', 'kart' (sozluk.Kart), 'parca' (sıra, metin), 'bitti', 'hata', 'tik' (Kart)."""
         self.ayar, self.gecmis, self.bildir = ayar, gecmis, bildir
         self.no = 0  # son isteğin numarası; küçük numaralı işler bırakılır
-        self.okuyucu = self.cevirmen = self.cevirmen_ad = None
+        self.okuyucu = self.cevirmen = self.cevirmen_ad = self.sozluk = None
         self.sira = queue.Queue()
         self.son = time.monotonic()
         self.is_parcacigi = threading.Thread(target=self._dongu, daemon=True)
@@ -33,6 +33,15 @@ class Isci:
     def cevir(self, gri, kutu) -> int:
         self.no += 1
         self.sira.put((self._cevir, (self.no, gri, kutu)))
+        return self.no
+
+    def tikla(self, no, kelime, cumle, ceviri):
+        """Arapça metinde tıklanan kelimenin kartı; süren çeviriyi bölmez, sıraya girer."""
+        self.sira.put((self._tikla, (no, kelime, cumle, ceviri)))
+
+    def kart(self, arapca, cumle="") -> int:
+        self.no += 1
+        self.sira.put((self._kart_goster, (self.no, arapca)))
         return self.no
 
     def vazgec(self):
@@ -78,22 +87,78 @@ class Isci:
 
             self.okuyucu = Okuyucu()
 
+    def _sozluk(self):
+        if self.sozluk is None and sozluk.kurulu():
+            self.sozluk = sozluk.Sozluk()
+        return self.sozluk
+
+    def _tikla(self, no, kelime, cumle, ceviri):
+        s = self._sozluk()
+        k = s and s.kart(kelime, cumle, ceviri)
+        self.bildir(no, "tik", (kelime, k))
+
+    def _kart_goster(self, no, arapca):
+        s = self._sozluk()
+        k = s and s.kart(arapca)
+        if k:
+            self.bildir(no, "kart", k)
+
+    def _tek_cumle(self, no, cumle, terimler=None):
+        """Bir cümleyi çevirir; iş iptal edilirse None."""
+        t, akis = "", self.cevirmen.cevir(cumle, terimler)
+        for p in akis:
+            if no != self.no:
+                akis.close()
+                return None
+            t += p
+        return t.strip()
+
+    def _kisa(self, no, arapca, cevre) -> bool:
+        """Kelime ya da ibare kartı. Sözlükte yoksa False: o zaman model çevirir."""
+        s = self._sozluk()
+        n = sozluk.kelime_sayisi(arapca)
+        if not s or not 1 <= n <= sozluk.IBARE_EN_COK:
+            return False
+        k = s.kart(arapca)
+        if not k:
+            return False
+        if n > 1 and not k.anlam:  # kalıp değil: ibareyi model çevirir, kelimeler altta durur
+            self._yukle()
+            k.ceviri = self._tek_cumle(no, " ".join(arapca.split()), s.terimler(arapca))
+            if k.ceviri is None:
+                return True
+        self.bildir(no, "kart", k)
+        if not k.anlam and sozluk.kelime_sayisi(cevre) >= n + 2:  # satırın çevirisi doğru anlamı seçtirir
+            self._yukle()
+            c = self._tek_cumle(no, " ".join(cevre.split()), s.terimler(cevre))
+            if c is None:
+                return True
+            yeni = s.kart(arapca, cevre, c)
+            if yeni:
+                yeni.ceviri = k.ceviri
+                k = yeni
+            self.bildir(no, "kart", k)
+        if self.ayar["gecmis"]:
+            self.gecmis.ekle(arapca, k.ozet, "sözlük" if not k.ceviri else self.cevirmen_ad)
+        self.bildir(no, "kart_bitti", k.ozet)
+        return True
+
     def _cevir(self, no, gri, kutu):
         if no != self.no:
             return
         self._okuyucu_yukle()
-        arapca = ceviri.okunur(self.okuyucu.oku_secim(gri, kutu))
+        arapca, cevre = map(ceviri.okunur, self.okuyucu.oku_cevreli(gri, kutu))
         if not any("ء" <= c <= "ي" for c in arapca):
             self.bildir(no, "hata", "Bu alanda Arapça yazı bulunamadı.")
             return
         self.bildir(no, "arapca", arapca)
-        if no != self.no:
+        if no != self.no or self._kisa(no, arapca, cevre):
             return
         self._yukle()
-        cumleler = []
+        s, cumleler = self._sozluk(), []
         for i, c in enumerate(ceviri.cumleler(arapca)):
             cumleler.append("")
-            akis = self.cevirmen.cevir(c)
+            akis = self.cevirmen.cevir(c, s.terimler(c) if s else None)
             for p in akis:
                 if no != self.no:
                     akis.close()
