@@ -12,7 +12,8 @@ GECMIS = Path(os.environ.get("XDG_STATE_HOME") or Path.home() / ".local/state") 
 
 VARSAYILAN = {
     "kisayol": "<Super><Shift>a",
-    "yazi": 14,  # Türkçe çevirinin boyu (punto)
+    "yazi": 11,  # Türkçe çevirinin boyu (punto)
+    "gorunum": "kart",  # çeviri penceresi: "kart" (küçük kart, açılır) ya da "cevap" (yalnız Türkçesi)
     "bellek_dk": 15,  # modeller kullanılmadan bu kadar bekler; 0 = hiç boşaltma
     "model": "Hy-MT3 1.8B",
     "gecmis": True,

@@ -48,3 +48,9 @@ kısayolu ekle. Her özelliği çalıştırarak dene, elle denemem gerekenleri s
 - Girecekler: terim bekçisi (sözlük uzun cümleyi de düzeltir), kökün Türkçedeki akrabaları,
   Arapça metinde kelimeye tıklayınca kart, klasik/bugünkü anlam ayrımı.
 - **İstenmedi, ekleme:** okuma şüphesini gösterme, "bu kelimeyi kaçıncı kez soruyorsun".
+
+## Pencere davranışı ve küçük tasarım (2026-12-29)
+- Seçim ekranı GNOME'un ekran görüntüsü aracı gibi doğrudan açılsın; Süper'e basınca arkada kaybolmasın, kısayol her basışta çalışsın.
+- Çeviri penceresi başka yere tıklayınca kapansın.
+- Çeviri penceresi çok daha küçük olsun, "Mercek" başlığı olmasın. Seçilen: **küçük kart** (anlam ve Arapçası, gerisi oka tıklayınca) varsayılan;
+  **yalnız cevap** ayarlardan seçilebilir.

@@ -11,6 +11,7 @@ gi.require_version("Gtk", "4.0")
 gi.require_version("Adw", "1")
 from gi.repository import Adw, Gdk, Gio, GLib, Gtk
 
+from . import ekran
 from .ayar import KOK, UYGULAMA, Ayarlar, Gecmis
 from .isci import Isci
 
@@ -19,7 +20,7 @@ class Uygulama(Adw.Application):
     def __init__(self):
         super().__init__(application_id=UYGULAMA)
         self.ana = self.sonuc = self.secici = None
-        self.no, self.parcalar = 0, {}
+        self.no, self.parcalar, self.gizli, self.kapanis = 0, {}, [], 0
 
     def do_startup(self):
         Adw.Application.do_startup(self)
@@ -33,6 +34,10 @@ class Uygulama(Adw.Application):
         c.load_from_path(str(KOK / "veri/stil.css"))
         Gtk.StyleContext.add_provider_for_display(Gdk.Display.get_default(), c, Gtk.STYLE_PROVIDER_PRIORITY_APPLICATION)
         Gtk.Window.set_default_icon_name(UYGULAMA)
+        try:
+            ekran.aktifi_dinle(self._one_gecen)
+        except RuntimeError as e:  # X11 yok: ayarlar yine açılsın, seçimde söylenir
+            print(e)
         self.hold()  # pencereler kapansa da kısayol için beklesin
 
     def do_activate(self):
@@ -50,15 +55,22 @@ class Uygulama(Adw.Application):
 
     # --- seçim ---
     def sec(self):
-        if self.secici:
+        if self.secici is True:  # açılmak üzere
             return
+        if self.secici:  # açık kalmış seçim yeni basışı engellemesin
+            self.secici.kapat()
         self.isci.isit()
         # Kendi pencerelerimiz yazıyı örtmesin
-        acik = [p for p in (self.sonuc, self.ana) if p and p.get_visible()]
-        for p in acik:
-            p.set_visible(False)
+        if self.sonuc:
+            self.sonuc.balonu_kaldir()
+        for p in (self.sonuc, self.ana):
+            if p and p.get_mapped():
+                ekran.saydam(p.get_surface().get_xid(), True)
+                self.gizli.append(p)
+        yeni_kapandi = GLib.get_monotonic_time() - self.kapanis < 300_000
+        bekle = 100 if self.gizli or self.secici or yeni_kapandi else 1
         self.secici = True
-        GLib.timeout_add(220 if acik else 1, self._sec)
+        GLib.timeout_add(bekle, self._sec)
 
     def _sec(self):
         from .secim import Secici
@@ -66,17 +78,36 @@ class Uygulama(Adw.Application):
         try:
             self.secici = Secici(self, self._secildi, self._vazgecildi)
         except Exception as e:
-            self.secici = None
+            self._vazgecildi()
             self._pencere().hata(str(e))
             self.sonuc.goster()
         return False
 
     def _vazgecildi(self):
         self.secici = None
+        for p in self.gizli:
+            if p.get_mapped():
+                ekran.saydam(p.get_surface().get_xid(), False)
+        self.gizli = []
+        if self.sonuc:  # seçim sürerken öne başka pencere geçmiş olabilir
+            self._one_gecen(ekran.aktif())
+
+    def _one_gecen(self, xid):
+        """Başka pencereye geçilince çeviri penceresi kapanır; genel görünüm (Süper) kapatmaz."""
+        s = self.sonuc
+        if not xid or self.secici or not s or not s.get_mapped():
+            return
+        if xid == s.get_surface().get_xid():
+            s.one_geldi = True
+        elif s.one_geldi:
+            s.close()
 
     def _secildi(self, goruntu, kutu, ekran_kutusu, monitor):
-        self.secici = None
         import cv2
+
+        if self.sonuc:  # yenisi gelecek; eskisi bir an görünmesin
+            self.gizli = [x for x in self.gizli if x is not self.sonuc]
+        self._vazgecildi()
 
         self.parcalar = {}
         self.no = self.isci.cevir(cv2.cvtColor(goruntu, cv2.COLOR_BGRA2GRAY), kutu)
@@ -89,11 +120,13 @@ class Uygulama(Adw.Application):
         from .sonuc import Sonuc
 
         if self.sonuc:
+            self.sonuc.balonu_kaldir()
             self.sonuc.destroy()  # yazı boyu değişmiş olabilir; yenisi ucuz
         self.sonuc = Sonuc(self, self.ayar, self._sonuc_kapandi, lambda *a: self.isci.tikla(self.no, *a))
         return self.sonuc
 
     def _sonuc_kapandi(self):
+        self.kapanis = GLib.get_monotonic_time()
         self.isci.vazgec()
         self.no, self.sonuc = 0, None
 

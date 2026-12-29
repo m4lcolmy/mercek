@@ -1,5 +1,10 @@
 .mercek-secim { background: black; }
 .mercek-ipucu { background: rgba(20,20,24,.88); color: white; padding: 9px 18px; border-radius: 99px; font-weight: 600; }
 .mercek-arapca { font-family: "Noto Naskh Arabic", "Amiri", serif; }
-.mercek-kaynak { background: alpha(currentColor, .05); border-radius: 12px; padding: 10px 14px; }
+/* Büyük gölge, küçücük pencerede köşeleri üst üste bindirip çizgi yapıyor */
+window.mercek-sonuc.csd { border-radius: 9px; box-shadow: 0 2px 7px 1px alpha(black, .28), 0 0 0 1px alpha(black, .12); }
+.mercek-dugme { min-width: 18px; min-height: 18px; padding: 0; margin: 0; border-radius: 5px; -gtk-icon-size: 14px; opacity: .6; }
+.mercek-dugme:hover { opacity: 1; }
+.mercek-dugme.gizli { opacity: 0; }
 .mercek-asil { font-weight: 700; }
+.mercek-sonuc label { caret-color: transparent; }

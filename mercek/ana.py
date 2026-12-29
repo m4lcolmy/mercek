@@ -14,6 +14,7 @@ from .ayar import UYGULAMA
 BELLEK = [(5, "5 dakika"), (15, "15 dakika"), (60, "1 saat"), (0, "Hep açık kalsın")]
 MODEL_NOTU = {"Hy-MT3 1.8B": "Önerilen · 2,2 GB bellek", "Hy-MT2 1.8B": "2,2 GB bellek",
               "NLLB-200 1.3B": "Daha hızlı, daha hatalı · 1,6 GB bellek", "NLLB-200 600M": "En hızlı, en hatalı · 0,9 GB bellek"}
+GORUNUM = [("kart", "Küçük kart", "Anlam ve Arapçası; gerisi oka tıklayınca"), ("cevap", "Yalnız cevap", "En küçüğü; gerisi pencereye tıklayınca")]
 OTOMATIK = GLib.get_user_config_dir() + f"/autostart/{UYGULAMA}.desktop"
 
 
@@ -54,7 +55,16 @@ class Ana(Adw.ApplicationWindow):
         r.add_suffix(self.tus)
         r.connect("activated", lambda *_: self._tus_sor())
         g.add(r)
-        r = Adw.SpinRow.new_with_range(11, 32, 1)
+        r = Adw.ComboRow(title="Çeviri penceresi", model=Gtk.StringList.new([ad for _, ad, _ in GORUNUM]))
+        r.set_selected(next((i for i, g_ in enumerate(GORUNUM) if g_[0] == self.ayar["gorunum"]), 0))
+        r.set_subtitle(GORUNUM[r.get_selected()][2])
+
+        def gorunum(r, _):
+            self.ayar.koy("gorunum", GORUNUM[r.get_selected()][0])
+            r.set_subtitle(GORUNUM[r.get_selected()][2])
+        r.connect("notify::selected", gorunum)
+        g.add(r)
+        r = Adw.SpinRow.new_with_range(9, 32, 1)
         r.set_title("Çeviri yazı boyu")
         r.set_value(self.ayar["yazi"])
         r.connect("notify::value", lambda r, _: self.ayar.koy("yazi", int(r.get_value())))

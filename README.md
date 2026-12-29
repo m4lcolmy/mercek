@@ -24,15 +24,16 @@ cd mercek
 
 1. **Super+Shift+A**'ya bas.
 2. Yazıyı kare içine al.
-3. Çeviriyi oku. **Esc** pencereyi kapatır, **Ctrl+C** çeviriyi kopyalar.
+3. Çeviriyi oku. **Esc** ya da başka yere tıklamak pencereyi kapatır, **Ctrl+C** çeviriyi kopyalar.
 
 Ne kadar seçtiğine göre farklı sonuç gelir:
 
-- **Tek kelime:** sözlük kartı. Cümleye uyan anlam üstte, altında kökü, ekleri, çoğulu ya da çekimi ve Türkçedeki akrabaları.
+- **Tek kelime:** sözlük kartı. Cümleye uyan anlam üstte; oka tıklayınca kökü, ekleri, çoğulu ya da çekimi ve Türkçedeki akrabaları açılır.
 - **2-5 kelime:** kalıpsa kalıbın anlamı, değilse çevirisi ve kelimelerin tek tek anlamı.
 - **Daha uzunu:** çeviri. Nahiv, fıkıh ve hadis terimleri yerleşik Türkçesiyle verilir.
 
-Pencerenin altındaki "Arapça metin" okunan yazıyı gösterir; içindeki bir kelimeye tıklarsan kartı açılır.
+Uzun çeviride ok, okunan Arapça metni gösterir; içindeki bir kelimeye tıklarsan kartı açılır.
+Pencere kenarından tutulup taşınır. Daha da küçüğü için ayarlardan **Yalnız cevap** görünümünü seç.
 Ayarlar ve geçmiş, uygulama menüsündeki Mercek'tedir.
 
 ## Bilmen gerekenler

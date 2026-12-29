@@ -46,8 +46,13 @@ gapplication action io.github.m4lcolmy.Mercek sec           # kısayolun yaptı�
   `isci.py` (tek iş parçacığı: OCR + çeviri), `ceviri.py` (llama-server / NLLB), `kisayol.py`, `ekran.py` (yalnız X11).
 - Çevre, seçimin durduğu kâğıtla sınırlanır (`ocr.sayfa`); yoksa masaüstü/pencere kenarı satır bulmayı bozuyor.
   OCR değişince **üç sahne de** ölçülür. Okuyucu emin değilse (`EMIN`) daha dar çevreyle yeniden okur.
-- GTK4/X11: tam ekran pencereye `set_default_size` verilmezse tam ekran olmuyor; pencere türü UTILITY yapılırsa da.
+- Seçim ekranı pencere değil **örtüdür** (`ekran.ortu_yap`, override-redirect) ve klavyeyi tutar (`ekran.klavyeyi_tut`): Süper, Alt+Tab, Alt+F4 işlemez,
+  Esc ekran.py'nin kendi X bağlantısından gelir. Fare 60 sn durursa vazgeçilir (klavye tutulurken ekran kilitlenemez). GTK boyu %80'e kısar → `set_size_request`.
+- Kısayol her basışta çalışmalı: açık kalmış seçim kapatılıp yenisi açılır. Kendi pencerelerimiz seçimde gizlenmez, `ekran.saydam` ile görünmez olur (yeri, odağı bozulmasın).
+- Çeviri penceresi başka pencereye geçilince **kapanır** (kullanıcı istedi), Süper'e basınca kapanmaz: `_NET_ACTIVE_WINDOW` izlenir (`_one_gecen`). Elle taşınınca bir daha yeri değiştirilmez.
+- Popover `autohide=True` klavyeyi kilitler, kısayol ve Süper çalışmaz; kelime kartı bu yüzden `autohide=False`.
 - Arayüz denemesi: Xephyr içinde ayrı D-Bus ile `gnome-shell --x11`; kullanıcının ekranını meşgul etme.
+  `servicedir`siz bir D-Bus ayarıyla açılırsa portal beklemesi (25 sn) olmaz; iç ekran 1600x1200 olur.
 - Kelimeye satır bağlamı vermek çeviriyi tutarlı iyileştirmedi (10 kelimede 3 iyi, 2 kötü); alınmadı.
 - Yayın (2026-12-29): github.com/m4lcolmy/mercek, Apache-2.0. `kur.sh` okuma modellerini `modeller-1` sürümünden indirir;
   model değişince yeni sürüm (`modeller-2`…) aç, eskisinin üstüne yazma. README görüntüsünde kitap sayfası değil, kendi ürettiğimiz sayfa var.
@@ -74,3 +79,8 @@ gapplication action io.github.m4lcolmy.Mercek sec           # kısayolun yaptı�
   okuma yazı tipi de bu). Kartların hepsini bir arada görmek için `kart_yap` çıktısını tek pencereye dizip koyu ve açık temada bak.
 - Özel adlar: `veri/ad_elle.txt` (elle), gerisini `scripts/ozel_ad.py` harekesinden Türkçe yazar. Ders: Wiktionary'nin "a male given name" anlamı içi boş diye
   **atılmaz**, ad olarak gösterilir (yoksa طه "İslam peygamberi" çıkıyordu). Cümle çevirisinde ad geçiyorsa (Taha, Hasan) ad anlamı öne gelir.
+- Küçük pencere (kullanıcı 2026-12-29'da seçti): başlık yok, en yazıya göre (`GENIS` 40 harf), yazı 11 punto. `gorunum` ayarı: "kart" (varsayılan) ya da "cevap".
+  `kart_yap(kart, boy, hal, araclar)` üç hâlde çizer: "kapali", "acik", "cevap". İpucu balonu yazıyı kapatmasın.
+- Kaydırma çubuğu boşta bile 50 piksel yer ister (politika EXTERNAL). Büyük CSS gölgesi küçük pencerede çizgi yapar. GTK arka arkaya boy isteğini yutabilir (`_boy_denetle`).
+- Kapanan pencere hemen saydam yapılır; yoksa GNOME'un kapanış canlandırması yeni seçimin görüntüsüne girip okunur.
+- README GIF'i: kendi sayfamız, iç oturumda çekildi; arayüz değişince yeniden çekilir.

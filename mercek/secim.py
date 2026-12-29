@@ -1,4 +1,7 @@
-"""Ekranın donmuş görüntüsü üstünde kare seçtiren pencereler (her monitöre bir tane)."""
+"""Ekranın donmuş görüntüsü üstünde kare seçtiren örtü (her monitöre bir tane).
+
+GNOME'un ekran görüntüsü aracı gibi davranır: pencere yöneticisi örtüyü görmez, klavye seçim bitene kadar bizdedir.
+Böylece Süper, Alt+Tab, Alt+F4 seçimi arkaya atamaz."""
 
 import gi
 
@@ -9,7 +12,6 @@ from gi.repository import Gdk, GdkX11, GLib, Graphene, Gsk, Gtk
 from . import ekran
 
 
-
 def renk(ad):
     r = Gdk.RGBA()
     r.parse(ad)
@@ -18,6 +20,7 @@ def renk(ad):
 
 KARARTMA, CIZGI = renk("rgba(0,0,0,0.42)"), renk("#ffc233")
 EN_AZ = 6  # piksel; bundan küçük sürükleme seçim sayılmaz
+BOS_SURE = 60  # sn; fare bu kadar durursa vazgeçilir, yoksa klavye bizdeyken ekran kilitlenemez
 
 
 def dikdortgen(x, y, w, h):
@@ -66,15 +69,36 @@ class Secici:
 
     def __init__(self, app, secildi, vazgecildi):
         self.secildi, self.vazgecildi, self.pencereler = secildi, vazgecildi, []
+        self.acik, self.son = True, GLib.get_monotonic_time()
         self.goruntu = ekran.yakala()
         monitorler = list(Gdk.Display.get_default().get_monitors())
         k = [m.get_geometry() for m in monitorler]
         # X11'de bütün monitörler aynı tam sayı ölçeği kullanır
         self.olcek = self.goruntu.shape[1] / max(g.x + g.width for g in k)
-        for m, g in zip(monitorler, k):
-            self._pencere(app, m, g)
+        try:
+            for g in k:
+                self._pencere(app, g)
+        except Exception:
+            self.kapat()
+            raise
+        if self._tut():  # kısayolun tuşları hâlâ basılıysa bırakılana kadar yeniden dene
+            GLib.timeout_add(15, self._tut)
+        GLib.timeout_add_seconds(5, self._bos_mu)
 
-    def _pencere(self, app, monitor, g):
+    def _tut(self):
+        return self.acik and not ekran.klavyeyi_tut(lambda tus: tus == Gdk.KEY_Escape and self.birak())
+
+    def _bos_mu(self):
+        if self.acik and GLib.get_monotonic_time() - self.son > BOS_SURE * 1_000_000:
+            self.birak()
+        return self.acik
+
+    def birak(self):
+        if self.acik:
+            self.kapat()
+            self.vazgecildi()
+
+    def _pencere(self, app, g):
         o = self.olcek
         parca = self.goruntu[round(g.y * o) : round((g.y + g.height) * o), round(g.x * o) : round((g.x + g.width) * o)]
         doku = Gdk.MemoryTexture.new(parca.shape[1], parca.shape[0], Gdk.MemoryFormat.B8G8R8A8_PREMULTIPLIED,
@@ -87,20 +111,24 @@ class Secici:
         ipucu.add_css_class("mercek-ipucu")
         ust.add_overlay(ipucu)
         p.set_child(ust)
-        t = Gtk.EventControllerKey()
-        t.connect("key-pressed", lambda _c, tus, *_: tus == Gdk.KEY_Escape and (self.kapat(), self.vazgecildi()) and True)
-        p.add_controller(t)
         sag = Gtk.GestureClick(button=3)
-        sag.connect("pressed", lambda *_: (self.kapat(), self.vazgecildi()))
+        sag.connect("pressed", lambda *_: self.birak())
         p.add_controller(sag)
-        p.set_default_size(g.width, g.height)  # boysuz pencere X11'de tam ekran olmuyor
-        p.fullscreen_on_monitor(monitor)
+        fare = Gtk.EventControllerMotion()
+        fare.connect("motion", lambda *_: setattr(self, "son", GLib.get_monotonic_time()))
+        p.add_controller(fare)
+        p.connect("close-request", lambda *_: self.birak() or True)
+        p.set_size_request(g.width, g.height)  # GTK yoksa ekranın %80'ine küçültüyor
         Gtk.Widget.realize(p)
-        yuzey = p.get_surface()
-        yuzey.set_skip_taskbar_hint(True)
-        yuzey.set_user_time(GdkX11.x11_get_server_time(yuzey))  # GNOME odağı versin
-        p.present()
         self.pencereler.append(p)
+        xid = p.get_surface().get_xid()
+        p.get_display().sync()  # pencere sunucuda gerçekten oluşsun; ekran.py ayrı bağlantı kullanıyor
+        yer = xid, *(round(v * o) for v in (g.x, g.y, g.width, g.height))
+        ekran.ortu_yap(xid)
+        ekran.yerlestir(*yer)
+        p.present()
+        p.get_display().sync()
+        ekran.yerlestir(*yer)
 
     def _sec(self, kutu, g):
         x, y, w, h = kutu
@@ -110,6 +138,8 @@ class Secici:
         self.secildi(self.goruntu, tuple(round(v * o) for v in (x, y, x + w, y + h)), (x, y, w, h), g)
 
     def kapat(self):
+        self.acik = False
+        ekran.klavyeyi_birak()
         for p in self.pencereler:
             p.destroy()
         self.pencereler = []
